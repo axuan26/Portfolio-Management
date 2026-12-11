@@ -140,8 +140,14 @@ p, label, [data-testid="stMetricLabel"], [data-testid="stMetricValue"] {color:#2
                linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent);
     mask-composite:intersect;
 }
+.st-key-risk_panel {min-height:34rem}
 .st-key-risk_panel::before {
-    right:4%;width:min(36%,21rem);aspect-ratio:688/950;
+    inset:.4rem .35rem .4rem auto;
+    width:46%;
+    aspect-ratio:auto;
+    transform:none;
+    background-size:cover;
+    background-position:center 87%;
 }
 .st-key-compare_intro {
     background-image:linear-gradient(110deg,#f6f3ecf0,#f6f3ec86 63%,#f6f3ec16),PAGE_ART;
@@ -151,6 +157,9 @@ p, label, [data-testid="stMetricLabel"], [data-testid="stMetricValue"] {color:#2
 .allocation-legend {display:flex;flex-wrap:wrap;justify-content:center;gap:.32rem 1rem;font-size:1.02rem}
 .allocation-legend span {display:inline-flex;gap:.38rem;align-items:center}
 .allocation-legend i {height:.62rem;width:.62rem;border-radius:50%;flex-shrink:0}
+.allocation-legend-slot {display:grid;align-items:start}
+.allocation-legend-slot > .allocation-legend {grid-area:1/1}
+.allocation-legend-sizer {visibility:hidden}
 .st-key-event_controls,.st-key-budget_form {
     background:#fffcf1b8;backdrop-filter:blur(12px);border-radius:15px;padding:.9rem 1.05rem;
     border:1px solid #fffdf5;
@@ -166,6 +175,7 @@ p, label, [data-testid="stMetricLabel"], [data-testid="stMetricValue"] {color:#2
 .budget-summary,.result-card {padding:.9rem 1rem;background:#fffcf0d9;border:1px solid #e1e2d6;border-radius:.85rem}
 .budget-summary p,.result-card p {margin:.36rem 0;font-size:1.05rem}
 .budget-summary .amount,.result-card .amount {font-weight:720;font-size:clamp(1.55rem,2.25vw,2.05rem);line-height:1.2}
+.result-card .card-label {font-weight:650}
 .budget-summary .emphasis {border-top:1px solid #d8dfd4;padding-top:.6rem;margin-top:.6rem}
 .series-swatch {display:inline-block;width:1.55em;margin-right:.42em;border-top:3px solid;vertical-align:.25em}
 :is(.st-key-history_show_0,.st-key-history_show_1,.st-key-history_show_2) label p::before {
@@ -183,6 +193,7 @@ p, label, [data-testid="stMetricLabel"], [data-testid="stMetricValue"] {color:#2
 [data-testid="stBaseButton-primary"]:hover, [data-testid="stBaseButton-primaryFormSubmit"]:hover {background:#244236}
 @media(max-width:700px) {
  [data-testid="stMainBlockContainer"] {padding-top:1rem}
+ .allocation-legend-sizer {display:none}
  .st-key-home_hero {min-height:30rem;background-position:65% center}
  .st-key-budget_panel,.st-key-risk_panel,.st-key-event_setup {
     background-image:linear-gradient(180deg,#f6f3ec 42%,#f6f3ecde),PAGE_ART;
@@ -194,6 +205,10 @@ p, label, [data-testid="stMetricLabel"], [data-testid="stMetricValue"] {color:#2
  }
  .st-key-risk_panel::before,.st-key-event_setup::before {
     top:auto;bottom:0;left:50%;right:auto;transform:translateX(-50%);width:min(70%,23rem);
+ }
+ .st-key-risk_panel::before {
+    height:clamp(14rem,65vw,24rem);
+    background-position:center 82%;
  }
 }
 </style>""".replace("PAGE_ART", artwork), unsafe_allow_html=True)
@@ -308,7 +323,7 @@ def risk_profile():
         )
 
     with st.container(key="risk_panel"):
-        content, _ = st.columns([1.65, 1], gap="large")
+        content, _ = st.columns([1.3, 1], gap="large")
         with content:
             if show_result:
                 score = st.session_state["risk_score"]
@@ -388,7 +403,14 @@ def grouped_holdings(snapshot):
     return groups
 
 
-def allocation_chart(snapshot):
+def allocation_legend(groups):
+    return "".join(
+        f'<span><i style="background:{GROUP_COLORS[group]}" aria-hidden="true"></i>{group}</span>'
+        for group in groups
+    )
+
+
+def allocation_chart(snapshot, legend_variants=()):
     groups = grouped_holdings(snapshot)
     total = snapshot["portfolio_value_cad"]
     if total <= .005:
@@ -408,11 +430,15 @@ def allocation_chart(snapshot):
                  alt.Tooltip("Weight:Q", format=".1%")],
     ).properties(height=172)
     show_chart(chart)
-    keys = "".join(
-        f'<span><i style="background:{GROUP_COLORS[group]}" aria-hidden="true"></i>{group}</span>'
-        for group, amount in groups.items() if amount > .005
-    )
-    st.markdown(f'<div class="allocation-legend">{keys}</div>', unsafe_allow_html=True)
+    keys = allocation_legend(group for group, amount in groups.items() if amount > .005)
+    legend = f'<div class="allocation-legend">{keys}</div>'
+    if legend_variants:
+        sizers = "".join(
+            f'<div class="allocation-legend allocation-legend-sizer" aria-hidden="true">{allocation_legend(groups)}</div>'
+            for groups in legend_variants
+        )
+        legend = f'<div class="allocation-legend-slot">{legend}{sizers}</div>'
+    st.markdown(legend, unsafe_allow_html=True)
 
 
 def portfolio_details(snapshots, meta):
@@ -441,11 +467,14 @@ def portfolio_swatch(name):
     )
 
 
-def result_card(label, value, description="", series=None):
+def result_card(label, value, description="", series=None, *, measure="", detail=""):
     mark = portfolio_swatch(series) if series else escape(label)
+    status = f'<p class="card-label">{escape(label)}</p>' if series and label else ""
+    measure_label = f'<p class="card-label">{escape(measure)}</p>' if measure else ""
+    detail_line = f'<p>{escape(detail)}</p>' if detail else ""
     st.markdown(
-        f'<div class="result-card"><p>{mark}</p><p class="amount">{escape(value)}</p>'
-        f'<p>{escape(description)}</p></div>', unsafe_allow_html=True,
+        f'<div class="result-card"><p>{mark}</p>{status}{measure_label}<p class="amount">{escape(value)}</p>'
+        f'<p>{escape(description)}</p>{detail_line}</div>', unsafe_allow_html=True,
     )
 
 
@@ -460,10 +489,11 @@ def projection_section(service, client):
     st.subheader("Projected portfolio value")
     horizon = st.slider("How many years would you like to simulate?", 3, 10,
                         int(client["baseline_horizon_years"]), key="outlook_horizon")
-    st.caption("The simulation starts with the portfolio shown above and follows it for the number of years you select.")
+    chart_area, summary = st.columns([2.45, 1], gap="large")
+    chart_area.caption("The simulation starts with the portfolio shown above and follows it for the number of years you select.")
     payload = {"client": client, "projection": {"months": horizon * 12, "paths": 1000}}
-    if st.button("Run projection", type="primary"):
-        with st.spinner("Simulating both portfolios…"):
+    if chart_area.button("Run projection", type="primary"):
+        with chart_area, st.spinner("Simulating both portfolios…"):
             try:
                 results = {
                     code: service.project({**request_for(client, code), "projection": payload["projection"]})
@@ -483,8 +513,8 @@ def projection_section(service, client):
         for code, label in UNIVERSES.items()
     ], ignore_index=True)
     curves["period"] = curves["month_index"].map(display_month)
-    view = st.radio("Projection view", ["Balance", "Difference"], horizontal=True)
-    show_range = view == "Balance" and st.checkbox("Show simulation range", key="outlook_range")
+    view = chart_area.radio("Projection view", ["Balance", "Difference"], horizontal=True)
+    show_range = view == "Balance" and chart_area.checkbox("Show simulation range", key="outlook_range")
     x = alt.X("month_index:Q", title=None, scale=alt.Scale(domain=[0, 12 * horizon], nice=False),
               axis=alt.Axis(values=list(range(0, 12 * horizon + 1, 12)),
                             labelExpr="datum.value == 0 ? 'Start' : 'Year ' + datum.value / 12",
@@ -523,7 +553,6 @@ def projection_section(service, client):
                 align="right", dx=-7, dy=dy, fontSize=13, fontWeight="bold", tooltip=False,
             ).encode(x=x, y=y, color=color, text="Portfolio:N")
 
-    chart_area, summary = st.columns([2.45, 1], gap="large")
     with chart_area:
         pick = alt.selection_point(name="selected_month", fields=["month_index"], on="click", nearest=True, empty=False, clear=False)
         guide = alt.Chart(gap).mark_rule(color="#9ca69d").encode(x=x).transform_filter(pick)
@@ -644,20 +673,28 @@ def goal_section(service, client):
     if saved is None or saved[0] != inputs:
         return
     results, extension = saved[1]
-    st.markdown(f"**{money(amount)} · {display_month(years * 12)}**")
+    st.markdown(f"**{display_month(years * 12)} · Median estimate**")
     for col, (code, name) in zip(st.columns(2), UNIVERSES.items()):
         with col:
             result = results[code]
             within_window, on_time = result["score"]
             lo, median, hi = result["range"]
-            result_card("", f"{on_time:,} out of 1,000", "Simulations with enough money on your planned date.", name)
-            st.markdown(f"**{money(median)}** available at the median, after keeping your emergency cash.")
+            gap = float(median - amount)
+            exact = abs(gap) < 1e-8
+            status = "Enough for your goal" if exact or gap >= 0 else "Short of your goal"
+            if exact:
+                detail = "Exactly enough for your goal"
+            else:
+                difference = f"Less than {money(1)}" if abs(gap) < .5 else money(abs(gap))
+                detail = f"{difference} {'above your goal' if gap > 0 else 'still needed'}"
+            result_card(status, money(median), "Available to spend", name, detail=detail)
+            st.caption(f"Reached your {money(amount)} goal on time in {on_time:,} of 1,000 simulations.")
             st.caption(f"Middle 80% on that date · {money(lo)} to {money(hi)}")
             if result["median_shortfall"] > .005:
                 st.caption(f"Median gap when the goal fell short · {money(result['median_shortfall'])}")
-            if extension:
-                st.caption(f"{within_window:,} out of 1,000 reached the goal by checking monthly over the "
-                           f"{extension}-month extension, starting on your planned date.")
+            if extension and within_window > on_time:
+                st.caption(f"{within_window:,} of 1,000 simulations reached your goal by the end of the "
+                           f"{extension}-month extension.")
             previous = result["regular"]
             chosen = result["holdings"]
             extra = chosen[-1] - previous[-1]
@@ -748,27 +785,37 @@ def historical_section(service, client):
     growth = wide.div(wide.iloc[0])
     drawdown = growth.div(growth.cummax()).sub(1)
 
-    selector, range_control = st.columns(2)
-    view = selector.radio("Historical chart", ["Cumulative return", "Drawdown"], horizontal=True)
-    period = range_control.radio("Date range", ["Full history", "Select dates"], horizontal=True)
-    values = drawdown if view == "Drawdown" else growth - 1
-    if period == "Select dates":
-        first, last = dates[0].date(), dates[-1].date()
-        end_default = min(last, max(first, date(2022, 12, 31)))
-        columns = st.columns(2)
-        start = columns[0].date_input("From", first, min_value=first, max_value=last, key="history_from")
-        end = columns[1].date_input("To", end_default, min_value=first, max_value=last, key="history_to")
-        values = values.loc[pd.Timestamp(start):pd.Timestamp(end)] if start <= end else values.iloc[:0]
-    shown = []
-    for i, (control, name) in enumerate(zip(st.columns(3), HISTORY_LABELS)):
-        if control.checkbox(name, value=True, key=f"history_show_{i}"):
-            shown.append(name)
-    if len(values) < 2:
-        st.info("Choose a date range containing at least two trading days.")
-    elif shown:
-        history_chart(values, view, shown, period == "Full history")
-    else:
-        st.info("Select at least one portfolio to see its performance.")
+    chart_area, summary = st.columns([2.45, 1], gap="large")
+    with chart_area:
+        selector, range_control = st.columns(2)
+        view = selector.radio("Historical chart", ["Cumulative return", "Drawdown"], horizontal=True)
+        period = range_control.radio("Date range", ["Full history", "Select dates"], horizontal=True)
+        values = drawdown if view == "Drawdown" else growth - 1
+        if period == "Select dates":
+            first, last = dates[0].date(), dates[-1].date()
+            end_default = min(last, max(first, date(2022, 12, 31)))
+            columns = st.columns(2)
+            start = columns[0].date_input("From", first, min_value=first, max_value=last, key="history_from")
+            end = columns[1].date_input("To", end_default, min_value=first, max_value=last, key="history_to")
+            values = values.loc[pd.Timestamp(start):pd.Timestamp(end)] if start <= end else values.iloc[:0]
+        with st.container(horizontal=True, gap="medium", key="history_series_controls"):
+            shown = [
+                name for i, name in enumerate(HISTORY_LABELS)
+                if st.checkbox(name, value=True, key=f"history_show_{i}")
+            ]
+        if len(values) < 2:
+            st.info("Choose a date range containing at least two trading days.")
+        elif shown:
+            row = history_chart(values, view, shown, period == "Full history")
+        else:
+            st.info("Select at least one portfolio to see its performance.")
+
+    if len(values) >= 2 and shown:
+        with summary:
+            st.markdown(f"**{row['Date']:%B %d, %Y}**")
+            st.caption("Click the chart to compare another date.")
+            for name in shown:
+                result_card("", f"{row[name]:.2%}", view, name)
 
     st.caption(f"All three portfolios start at 0% on {dates[0]:%B %d, %Y}. Returns include trading costs.")
     st.caption(
@@ -814,18 +861,13 @@ def history_chart(values, view, shown, full):
         alt.Tooltip("Date:T", format="%b %d, %Y"),
         *[alt.Tooltip(f"{name}:Q", format=".2%") for name in shown],
     ]).add_params(nearest)
-    chart_area, summary = st.columns([2.45, 1], gap="large")
-    with chart_area:
-        selection = show_chart((line + guide + hover).properties(height=315),
-            key=f"history_plot_{view}_{values.index[0].date()}_{values.index[-1].date()}_{'_'.join(shown)}",
-            on_select="rerun", selection_mode="selected_day")
+    selection = show_chart(
+        (line + guide + hover).properties(height=315),
+        key=f"history_plot_{view}_{values.index[0].date()}_{values.index[-1].date()}_{'_'.join(shown)}",
+        on_select="rerun", selection_mode="selected_day",
+    )
     selected = selection.selection.get("selected_day", [])
-    row = hover_data.iloc[int(selected[0]["day_id"])] if selected else hover_data.iloc[-1]
-    with summary:
-        st.markdown(f"**{row['Date']:%B %d, %Y}**")
-        st.caption("Click the chart to compare another date.")
-        for name in shown:
-            result_card("", f"{row[name]:.2%}", view, name)
+    return hover_data.iloc[int(selected[0]["day_id"])] if selected else hover_data.iloc[-1]
 
 
 def canada_mix_limit(snapshot, config):
@@ -871,11 +913,15 @@ def compare(service, meta):
 
     with st.container(key="compare_intro"):
         st.subheader("Starting allocation")
+        legend_variants = [
+            tuple(group for group, amount in grouped_holdings(snapshot).items() if amount > .005)
+            for snapshot in snapshots.values()
+        ]
         for column, (code, label) in zip(st.columns(2), UNIVERSES.items()):
-            with column, st.container(key=f"compare_card_{code.lower()}"):
+            with column, st.container(key=f"compare_card_{code.lower()}", height="stretch"):
                 st.markdown(f"**{code} · {label}**")
                 snapshot = snapshots[code]
-                allocation_chart(snapshot)
+                allocation_chart(snapshot, legend_variants)
                 cash = snapshot["amounts_cad"]["CASH"]
                 target = snapshot["cash_target_cad"]
                 st.caption(f"Emergency cash target · {money(target)}")
@@ -981,6 +1027,19 @@ def cash_flow_note(event, usual, shocked):
     before, after = usual[0], shocked[0]
     note = []
     if event in ("Job loss", "Income cut", "Extra expenses") and before["budget_surplus"] is not None:
+        before_left = max(0., before["budget_surplus"] - before["deposit"])
+        after_left = max(0., after["budget_surplus"] - after["deposit"])
+        less_left = before_left - after_left
+        if (
+            less_left >= .5
+            and after["deposit"] > .005
+            and abs(after["deposit"] - before["deposit"]) <= .005
+            and after["client_monthly_withdrawal_cad"] <= .005
+        ):
+            return (
+                f"You have {money(less_left)} less left over each month, "
+                f"but you can still invest {money(after['deposit'])} as planned."
+            )
         consumed = max(0., before["budget_surplus"]) - max(0., after["budget_surplus"])
         if consumed > .005:
             note.append(f"The change uses up {money(consumed)} of your monthly budget surplus.")
@@ -1077,7 +1136,10 @@ def scenario_result(usual, shocked, event):
     st.subheader(f"After {months} {'month' if months == 1 else 'months'}")
     for column, (label, row) in zip(st.columns(2), (("Without the change", usual[-1]), ("With the change", shocked[-1]))):
         with column:
-            result_card(label, money(row["portfolio_value_cad"]), f"Cash left · {money(row['amounts_cad']['CASH'])}")
+            result_card(
+                label, money(row["portfolio_value_cad"]),
+                f"Cash left · {money(row['amounts_cad']['CASH'])}", measure="Investment account value",
+            )
     delta = end_value - start_value
     if abs(delta) >= .5:
         st.markdown(f"**{money(abs(delta))} {'less' if delta < 0 else 'more'} in the account after {months} "
