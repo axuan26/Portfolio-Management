@@ -1,0 +1,3804 @@
+{
+  "schema_version": "1.3",
+  "currency": "CAD",
+  "universe": "U2",
+  "asof_date": "2025-12-31",
+  "months": 60,
+  "paths": 1000,
+  "seed": 9536,
+  "method": "historical_joint_block_bootstrap_current_mix_and_surplus_deployment",
+  "historical_sample": {
+    "first_month": "2016-01-29",
+    "last_month": "2025-12-31",
+    "observations": 120,
+    "block_months": 3
+  },
+  "client_inputs_used": {
+    "financial_assets_cad": 20100.0,
+    "student_loan_balance_cad": 25000.0,
+    "essential_monthly_expenses_cad": 2500.0,
+    "cash_coverage_months": 4,
+    "minimum_cash_reserve_cad": 10000.0,
+    "monthly_contribution_cad": 0.0,
+    "monthly_withdrawal_cad": 0.0,
+    "risk_aversion_coefficient": 5.0,
+    "utility_function": "mean_variance_of_portfolio_simple_return",
+    "baseline_horizon_years": 5,
+    "horizon_sensitivity_years": [
+      3,
+      5,
+      10
+    ],
+    "gross_annual_income_cad": 70000.0,
+    "cashflow_mode": "budget",
+    "monthly_take_home_income_cad": 3500,
+    "other_monthly_expenses_cad": 500,
+    "budget_contribution_policy": "confirmed_amount",
+    "confirmed_monthly_contribution_cad": 500,
+    "reserve_from_expenses": true,
+    "freeze_etf_buys_when_reserve_depleted": true
+  },
+  "budget": {
+    "mode": "budget",
+    "budget_surplus_cad": 500.0,
+    "contribution_policy": "confirmed_amount",
+    "confirmed_instruction_cad": 500,
+    "actual_monthly_contribution_cad": 500.0,
+    "monthly_withdrawal_cad": 0.0,
+    "monthly_savings_outside_managed_account_cad": 0.0,
+    "instruction_reduced_to_available_surplus": false,
+    "scope": "managed_account_only; outside savings are not available for simulated withdrawals"
+  },
+  "results": {
+    "AI_Overlay": {
+      "starting_account_value_cad": 20089.91008991009,
+      "starting_cash_cad": 10000.000000000606,
+      "cash_target_cad": 10000.0,
+      "fixed_etf_mix": {
+        "XIC": 0.19106388690336235,
+        "XUS": 0.20000000000000065,
+        "XFH": 0.002248687508917312,
+        "XBB": 0.30000000000001115,
+        "CGL.C": 0.1999999999999946,
+        "CGR": 0.0,
+        "CIF": 0.09999999999999429,
+        "XEC": 0.006687425587719632
+      },
+      "surplus_capital_deployment_fraction": 0.9999999999999402,
+      "curve": [
+        {
+          "month_index": 0,
+          "calendar_month": "2025-12",
+          "p10_cad": 20089.91008991009,
+          "median_cad": 20089.91008991009,
+          "p90_cad": 20089.91008991009,
+          "mean_cad": 20089.91008991009,
+          "median_cash_cad": 10000.000000000606,
+          "cumulative_scheduled_contributions_cad": 0.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 1,
+          "calendar_month": "2026-01",
+          "p10_cad": 20389.055692755515,
+          "median_cad": 20665.39688875538,
+          "p90_cad": 20893.763513731086,
+          "mean_cad": 20661.23572002673,
+          "median_cash_cad": 10000.000000000638,
+          "cumulative_scheduled_contributions_cad": 500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 2,
+          "calendar_month": "2026-02",
+          "p10_cad": 20903.81619448497,
+          "median_cad": 21304.064714056225,
+          "p90_cad": 21598.17740412378,
+          "mean_cad": 21264.4541541835,
+          "median_cash_cad": 10000.000000000677,
+          "cumulative_scheduled_contributions_cad": 1000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 3,
+          "calendar_month": "2026-03",
+          "p10_cad": 21421.90083733014,
+          "median_cad": 21860.187820310057,
+          "p90_cad": 22305.42851050604,
+          "mean_cad": 21867.89342150217,
+          "median_cash_cad": 10000.00000000071,
+          "cumulative_scheduled_contributions_cad": 1500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 4,
+          "calendar_month": "2026-04",
+          "p10_cad": 21922.39067518592,
+          "median_cad": 22479.81456532605,
+          "p90_cad": 23007.225025537868,
+          "mean_cad": 22474.121026828794,
+          "median_cash_cad": 10000.000000000748,
+          "cumulative_scheduled_contributions_cad": 2000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 5,
+          "calendar_month": "2026-05",
+          "p10_cad": 22422.39636430706,
+          "median_cad": 23065.3002754835,
+          "p90_cad": 23676.09328026224,
+          "mean_cad": 23058.917436879197,
+          "median_cash_cad": 10000.000000000782,
+          "cumulative_scheduled_contributions_cad": 2500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 6,
+          "calendar_month": "2026-06",
+          "p10_cad": 22995.034511926686,
+          "median_cad": 23657.23728105452,
+          "p90_cad": 24365.668261590385,
+          "mean_cad": 23667.849853382766,
+          "median_cash_cad": 10000.000000000819,
+          "cumulative_scheduled_contributions_cad": 3000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 7,
+          "calendar_month": "2026-07",
+          "p10_cad": 23486.163039260115,
+          "median_cad": 24276.332181953418,
+          "p90_cad": 25105.129371073053,
+          "mean_cad": 24290.424474773532,
+          "median_cash_cad": 10000.000000000855,
+          "cumulative_scheduled_contributions_cad": 3500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 8,
+          "calendar_month": "2026-08",
+          "p10_cad": 24042.469633711906,
+          "median_cad": 24920.167521831114,
+          "p90_cad": 25803.252429281994,
+          "mean_cad": 24920.903202638674,
+          "median_cash_cad": 10000.000000000893,
+          "cumulative_scheduled_contributions_cad": 4000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 9,
+          "calendar_month": "2026-09",
+          "p10_cad": 24586.34834379543,
+          "median_cad": 25536.771621737138,
+          "p90_cad": 26472.349336680792,
+          "mean_cad": 25538.162563785518,
+          "median_cash_cad": 10000.000000000975,
+          "cumulative_scheduled_contributions_cad": 4500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 10,
+          "calendar_month": "2026-10",
+          "p10_cad": 25137.20764878445,
+          "median_cad": 26162.051359802615,
+          "p90_cad": 27182.267839819695,
+          "mean_cad": 26160.21320116429,
+          "median_cash_cad": 10000.000000001075,
+          "cumulative_scheduled_contributions_cad": 5000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 11,
+          "calendar_month": "2026-11",
+          "p10_cad": 25695.67210560486,
+          "median_cad": 26815.225730685004,
+          "p90_cad": 27942.66947013567,
+          "mean_cad": 26808.443177166508,
+          "median_cash_cad": 10000.000000001111,
+          "cumulative_scheduled_contributions_cad": 5500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 12,
+          "calendar_month": "2026-12",
+          "p10_cad": 26319.111133200102,
+          "median_cad": 27433.984507380846,
+          "p90_cad": 28624.41160862842,
+          "mean_cad": 27468.169303144125,
+          "median_cash_cad": 10500.000000000877,
+          "cumulative_scheduled_contributions_cad": 6000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 13,
+          "calendar_month": "2027-01",
+          "p10_cad": 26862.214648732497,
+          "median_cad": 28081.09650026272,
+          "p90_cad": 29379.443057283035,
+          "mean_cad": 28121.89395832652,
+          "median_cash_cad": 10000.00000000122,
+          "cumulative_scheduled_contributions_cad": 6500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 14,
+          "calendar_month": "2027-02",
+          "p10_cad": 27441.25931573315,
+          "median_cad": 28717.922753914827,
+          "p90_cad": 30138.50107057146,
+          "mean_cad": 28784.25317044335,
+          "median_cash_cad": 10500.000000000946,
+          "cumulative_scheduled_contributions_cad": 7000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 15,
+          "calendar_month": "2027-03",
+          "p10_cad": 27973.73905687091,
+          "median_cad": 29397.862769338197,
+          "p90_cad": 30946.733247397256,
+          "mean_cad": 29430.65289904397,
+          "median_cash_cad": 10000.000000001328,
+          "cumulative_scheduled_contributions_cad": 7500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 16,
+          "calendar_month": "2027-04",
+          "p10_cad": 28578.356456959948,
+          "median_cad": 30047.757001043756,
+          "p90_cad": 31706.33193661893,
+          "mean_cad": 30100.579493786634,
+          "median_cash_cad": 10500.000000001006,
+          "cumulative_scheduled_contributions_cad": 8000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 17,
+          "calendar_month": "2027-05",
+          "p10_cad": 29181.333126480644,
+          "median_cad": 30728.73063181229,
+          "p90_cad": 32374.51001621794,
+          "mean_cad": 30771.967644232886,
+          "median_cash_cad": 10000.00000000144,
+          "cumulative_scheduled_contributions_cad": 8500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 18,
+          "calendar_month": "2027-06",
+          "p10_cad": 29802.172507363397,
+          "median_cad": 31408.28928318236,
+          "p90_cad": 33117.279969713665,
+          "mean_cad": 31449.028332174003,
+          "median_cash_cad": 10500.000000001053,
+          "cumulative_scheduled_contributions_cad": 9000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 19,
+          "calendar_month": "2027-07",
+          "p10_cad": 30222.99160083562,
+          "median_cad": 32120.89286462574,
+          "p90_cad": 33876.176289429204,
+          "mean_cad": 32121.29480918221,
+          "median_cash_cad": 10000.00000000155,
+          "cumulative_scheduled_contributions_cad": 9500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 20,
+          "calendar_month": "2027-08",
+          "p10_cad": 30794.485525538086,
+          "median_cad": 32798.67900061126,
+          "p90_cad": 34681.19737034168,
+          "mean_cad": 32823.16444443535,
+          "median_cash_cad": 10500.000000001111,
+          "cumulative_scheduled_contributions_cad": 10000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 21,
+          "calendar_month": "2027-09",
+          "p10_cad": 31431.22756109676,
+          "median_cad": 33490.36995666592,
+          "p90_cad": 35550.69095020047,
+          "mean_cad": 33515.60025859076,
+          "median_cash_cad": 10000.00000000166,
+          "cumulative_scheduled_contributions_cad": 10500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 22,
+          "calendar_month": "2027-10",
+          "p10_cad": 32048.321577743187,
+          "median_cad": 34141.513731931496,
+          "p90_cad": 36293.863222153916,
+          "mean_cad": 34220.25667435043,
+          "median_cash_cad": 10500.000000001164,
+          "cumulative_scheduled_contributions_cad": 11000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 23,
+          "calendar_month": "2027-11",
+          "p10_cad": 32667.507592202597,
+          "median_cad": 34898.43214279931,
+          "p90_cad": 37193.55428126962,
+          "mean_cad": 34912.914714452585,
+          "median_cash_cad": 10000.000000001786,
+          "cumulative_scheduled_contributions_cad": 11500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 24,
+          "calendar_month": "2027-12",
+          "p10_cad": 33148.8392650519,
+          "median_cad": 35564.24091992418,
+          "p90_cad": 37861.98189190316,
+          "mean_cad": 35597.4694345711,
+          "median_cash_cad": 10500.000000001244,
+          "cumulative_scheduled_contributions_cad": 12000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 25,
+          "calendar_month": "2028-01",
+          "p10_cad": 33714.160410725024,
+          "median_cad": 36270.2137791261,
+          "p90_cad": 38773.40876167532,
+          "mean_cad": 36292.44113714364,
+          "median_cash_cad": 10000.000000001859,
+          "cumulative_scheduled_contributions_cad": 12500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 26,
+          "calendar_month": "2028-02",
+          "p10_cad": 34476.346245259316,
+          "median_cad": 36933.48024720671,
+          "p90_cad": 39536.067651289406,
+          "mean_cad": 37016.964195658526,
+          "median_cash_cad": 10500.000000001337,
+          "cumulative_scheduled_contributions_cad": 13000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 27,
+          "calendar_month": "2028-03",
+          "p10_cad": 34994.60140117279,
+          "median_cad": 37722.9597070826,
+          "p90_cad": 40439.37818068605,
+          "mean_cad": 37727.80965944325,
+          "median_cash_cad": 10000.000000001946,
+          "cumulative_scheduled_contributions_cad": 13500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 28,
+          "calendar_month": "2028-04",
+          "p10_cad": 35672.73929227529,
+          "median_cad": 38404.35725956912,
+          "p90_cad": 41345.008397249934,
+          "mean_cad": 38469.82633721252,
+          "median_cash_cad": 10500.000000001375,
+          "cumulative_scheduled_contributions_cad": 14000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 29,
+          "calendar_month": "2028-05",
+          "p10_cad": 36237.875051855546,
+          "median_cad": 39187.06375492777,
+          "p90_cad": 42262.04182458184,
+          "mean_cad": 39225.31836727829,
+          "median_cash_cad": 10000.000000002052,
+          "cumulative_scheduled_contributions_cad": 14500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 30,
+          "calendar_month": "2028-06",
+          "p10_cad": 37052.894398188604,
+          "median_cad": 39983.27763108547,
+          "p90_cad": 43132.095940328654,
+          "mean_cad": 40000.94059780061,
+          "median_cash_cad": 10500.000000001462,
+          "cumulative_scheduled_contributions_cad": 15000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 31,
+          "calendar_month": "2028-07",
+          "p10_cad": 37664.68556549008,
+          "median_cad": 40686.51025957888,
+          "p90_cad": 44079.444906094155,
+          "mean_cad": 40766.965073380314,
+          "median_cash_cad": 10000.00000000219,
+          "cumulative_scheduled_contributions_cad": 15500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 32,
+          "calendar_month": "2028-08",
+          "p10_cad": 38291.08605392036,
+          "median_cad": 41305.8366763861,
+          "p90_cad": 44824.1998111804,
+          "mean_cad": 41528.78280705761,
+          "median_cash_cad": 10500.000000001495,
+          "cumulative_scheduled_contributions_cad": 16000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 33,
+          "calendar_month": "2028-09",
+          "p10_cad": 39001.00796745172,
+          "median_cad": 42053.454686723686,
+          "p90_cad": 45813.66267626688,
+          "mean_cad": 42257.81855503656,
+          "median_cash_cad": 10000.000000002292,
+          "cumulative_scheduled_contributions_cad": 16500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 34,
+          "calendar_month": "2028-10",
+          "p10_cad": 39567.90406305875,
+          "median_cad": 42878.64312671077,
+          "p90_cad": 46816.83275139616,
+          "mean_cad": 43064.091141892975,
+          "median_cash_cad": 10500.000000001626,
+          "cumulative_scheduled_contributions_cad": 17000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 35,
+          "calendar_month": "2028-11",
+          "p10_cad": 40195.836699638356,
+          "median_cad": 43541.72845565601,
+          "p90_cad": 47625.59696333697,
+          "mean_cad": 43834.89281213845,
+          "median_cash_cad": 10500.000000001597,
+          "cumulative_scheduled_contributions_cad": 17500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 36,
+          "calendar_month": "2028-12",
+          "p10_cad": 40760.52505914937,
+          "median_cad": 44436.69421599747,
+          "p90_cad": 48520.93433908424,
+          "mean_cad": 44607.18624916098,
+          "median_cash_cad": 10500.000000001686,
+          "cumulative_scheduled_contributions_cad": 18000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 37,
+          "calendar_month": "2029-01",
+          "p10_cad": 41375.00230307061,
+          "median_cad": 45129.07911427478,
+          "p90_cad": 49644.472488560525,
+          "mean_cad": 45428.78847170987,
+          "median_cash_cad": 10500.000000001806,
+          "cumulative_scheduled_contributions_cad": 18500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 38,
+          "calendar_month": "2029-02",
+          "p10_cad": 42079.70703487653,
+          "median_cad": 46056.271973119656,
+          "p90_cad": 50484.09688901844,
+          "mean_cad": 46219.80545414418,
+          "median_cash_cad": 10500.000000001819,
+          "cumulative_scheduled_contributions_cad": 19000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 39,
+          "calendar_month": "2029-03",
+          "p10_cad": 42744.1664991637,
+          "median_cad": 46857.035716410755,
+          "p90_cad": 51409.22541229444,
+          "mean_cad": 47067.8625463781,
+          "median_cash_cad": 10500.000000001928,
+          "cumulative_scheduled_contributions_cad": 19500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 40,
+          "calendar_month": "2029-04",
+          "p10_cad": 43501.5491412696,
+          "median_cad": 47766.13232290504,
+          "p90_cad": 52618.28547509573,
+          "mean_cad": 47897.84389628797,
+          "median_cash_cad": 10500.00000000194,
+          "cumulative_scheduled_contributions_cad": 20000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 41,
+          "calendar_month": "2029-05",
+          "p10_cad": 44191.83584618786,
+          "median_cad": 48613.77899082411,
+          "p90_cad": 53580.520957187255,
+          "mean_cad": 48737.76701936086,
+          "median_cash_cad": 10500.000000002074,
+          "cumulative_scheduled_contributions_cad": 20500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 42,
+          "calendar_month": "2029-06",
+          "p10_cad": 44977.17239938406,
+          "median_cad": 49354.78236925766,
+          "p90_cad": 54520.0630193735,
+          "mean_cad": 49584.04870378651,
+          "median_cash_cad": 10500.000000002105,
+          "cumulative_scheduled_contributions_cad": 21000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 43,
+          "calendar_month": "2029-07",
+          "p10_cad": 45544.14769772425,
+          "median_cad": 50224.27367231359,
+          "p90_cad": 55460.45740937181,
+          "mean_cad": 50409.447342366235,
+          "median_cash_cad": 10500.000000002183,
+          "cumulative_scheduled_contributions_cad": 21500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 44,
+          "calendar_month": "2029-08",
+          "p10_cad": 46335.81525690716,
+          "median_cad": 51021.889705750946,
+          "p90_cad": 56512.66272129189,
+          "mean_cad": 51267.66780991022,
+          "median_cash_cad": 10500.000000002274,
+          "cumulative_scheduled_contributions_cad": 22000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 45,
+          "calendar_month": "2029-09",
+          "p10_cad": 46926.724030486585,
+          "median_cad": 51906.72585756595,
+          "p90_cad": 57228.25234768954,
+          "mean_cad": 52094.06565090955,
+          "median_cash_cad": 10500.000000002286,
+          "cumulative_scheduled_contributions_cad": 22500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 46,
+          "calendar_month": "2029-10",
+          "p10_cad": 47567.45254617601,
+          "median_cad": 52695.78444794881,
+          "p90_cad": 58379.296901363785,
+          "mean_cad": 52876.08647949216,
+          "median_cash_cad": 10500.000000002356,
+          "cumulative_scheduled_contributions_cad": 23000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 47,
+          "calendar_month": "2029-11",
+          "p10_cad": 48387.0728305299,
+          "median_cad": 53652.96943514559,
+          "p90_cad": 59703.32479226165,
+          "mean_cad": 53759.80703911185,
+          "median_cash_cad": 10500.000000002507,
+          "cumulative_scheduled_contributions_cad": 23500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 48,
+          "calendar_month": "2029-12",
+          "p10_cad": 49153.18263139668,
+          "median_cad": 54457.11394717119,
+          "p90_cad": 60829.659061115635,
+          "mean_cad": 54621.9753510686,
+          "median_cash_cad": 10500.000000002496,
+          "cumulative_scheduled_contributions_cad": 24000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 49,
+          "calendar_month": "2030-01",
+          "p10_cad": 49847.166198123916,
+          "median_cad": 55093.77294493513,
+          "p90_cad": 61929.89446775574,
+          "mean_cad": 55495.468140300625,
+          "median_cash_cad": 10500.000000002561,
+          "cumulative_scheduled_contributions_cad": 24500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 50,
+          "calendar_month": "2030-02",
+          "p10_cad": 50393.00666255629,
+          "median_cad": 56120.71990360708,
+          "p90_cad": 62918.062613314694,
+          "mean_cad": 56361.268994696795,
+          "median_cash_cad": 10500.000000002721,
+          "cumulative_scheduled_contributions_cad": 25000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 51,
+          "calendar_month": "2030-03",
+          "p10_cad": 51396.92393461005,
+          "median_cad": 56894.3310574589,
+          "p90_cad": 63936.09701475133,
+          "mean_cad": 57292.708800231965,
+          "median_cash_cad": 10500.000000002681,
+          "cumulative_scheduled_contributions_cad": 25500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 52,
+          "calendar_month": "2030-04",
+          "p10_cad": 52034.851515330694,
+          "median_cad": 57820.16744494627,
+          "p90_cad": 64775.84607895529,
+          "mean_cad": 58187.47135159686,
+          "median_cash_cad": 10500.000000002763,
+          "cumulative_scheduled_contributions_cad": 26000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 53,
+          "calendar_month": "2030-05",
+          "p10_cad": 52781.90897512233,
+          "median_cad": 58697.77642614668,
+          "p90_cad": 65778.45414509275,
+          "mean_cad": 59076.21897850349,
+          "median_cash_cad": 10500.000000002909,
+          "cumulative_scheduled_contributions_cad": 26500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 54,
+          "calendar_month": "2030-06",
+          "p10_cad": 53633.07704056214,
+          "median_cad": 59804.25603638495,
+          "p90_cad": 67111.03258038437,
+          "mean_cad": 60082.96838353886,
+          "median_cash_cad": 10500.000000002852,
+          "cumulative_scheduled_contributions_cad": 27000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 55,
+          "calendar_month": "2030-07",
+          "p10_cad": 54456.12418246308,
+          "median_cad": 60567.1594928315,
+          "p90_cad": 68399.05781042489,
+          "mean_cad": 60970.66211697047,
+          "median_cash_cad": 10500.000000002929,
+          "cumulative_scheduled_contributions_cad": 27500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 56,
+          "calendar_month": "2030-08",
+          "p10_cad": 55183.19385615245,
+          "median_cad": 61473.292567295444,
+          "p90_cad": 69449.81384434429,
+          "mean_cad": 61931.014658238244,
+          "median_cash_cad": 10500.000000003096,
+          "cumulative_scheduled_contributions_cad": 28000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 57,
+          "calendar_month": "2030-09",
+          "p10_cad": 55984.22552369264,
+          "median_cad": 62542.493833101296,
+          "p90_cad": 70348.91310479047,
+          "mean_cad": 62929.203853376595,
+          "median_cash_cad": 10500.00000000303,
+          "cumulative_scheduled_contributions_cad": 28500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 58,
+          "calendar_month": "2030-10",
+          "p10_cad": 56799.78042585945,
+          "median_cad": 63533.64545897208,
+          "p90_cad": 71634.41157470725,
+          "mean_cad": 63896.42437935824,
+          "median_cash_cad": 10500.000000003109,
+          "cumulative_scheduled_contributions_cad": 29000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 59,
+          "calendar_month": "2030-11",
+          "p10_cad": 57585.01424454498,
+          "median_cad": 64445.28825748133,
+          "p90_cad": 72801.89310836523,
+          "mean_cad": 64857.70230629173,
+          "median_cash_cad": 10500.0000000033,
+          "cumulative_scheduled_contributions_cad": 29500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 60,
+          "calendar_month": "2030-12",
+          "p10_cad": 58408.029901691756,
+          "median_cad": 65518.212013738455,
+          "p90_cad": 73927.99991348069,
+          "mean_cad": 65805.8559799265,
+          "median_cash_cad": 10500.000000003181,
+          "cumulative_scheduled_contributions_cad": 30000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        }
+      ],
+      "terminal": {
+        "month_index": 60,
+        "calendar_month": "2030-12",
+        "p10_cad": 58408.029901691756,
+        "median_cad": 65518.212013738455,
+        "p90_cad": 73927.99991348069,
+        "mean_cad": 65805.8559799265,
+        "median_cash_cad": 10500.000000003181,
+        "cumulative_scheduled_contributions_cad": 30000.0,
+        "cumulative_requested_withdrawals_cad": 0.0,
+        "mean_future_trading_cost_cad": 35.79510395724784,
+        "mean_unfunded_withdrawals_cad": 0.0,
+        "fraction_paths_with_unfunded_withdrawals": 0.0,
+        "fraction_paths_terminal_cash_below_target": 0.0
+      },
+      "monthly_accounting_audit": [
+        {
+          "month_index": 1,
+          "mean_market_change_cad": 71.83663258546729,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.511002468828189
+        },
+        {
+          "month_index": 2,
+          "mean_market_change_cad": 103.72949813188904,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5110639751192044
+        },
+        {
+          "month_index": 3,
+          "mean_market_change_cad": 103.9520692786175,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5128019599488695
+        },
+        {
+          "month_index": 4,
+          "mean_market_change_cad": 106.74693331054665,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5193279839215409
+        },
+        {
+          "month_index": 5,
+          "mean_market_change_cad": 85.31597364056725,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5195635901613115
+        },
+        {
+          "month_index": 6,
+          "mean_market_change_cad": 109.45180238027406,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5193858767050715
+        },
+        {
+          "month_index": 7,
+          "mean_market_change_cad": 123.05146126650477,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4768398757384456
+        },
+        {
+          "month_index": 8,
+          "mean_market_change_cad": 130.89269184832577,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4139639831879938
+        },
+        {
+          "month_index": 9,
+          "mean_market_change_cad": 117.72428167580057,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.46492052895249897
+        },
+        {
+          "month_index": 10,
+          "mean_market_change_cad": 122.53689532354922,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.48625794477939643
+        },
+        {
+          "month_index": 11,
+          "mean_market_change_cad": 148.7475497728929,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5175737706768591
+        },
+        {
+          "month_index": 12,
+          "mean_market_change_cad": 160.2300984072522,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5039724296391025
+        },
+        {
+          "month_index": 13,
+          "mean_market_change_cad": 154.25562384536113,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5309686629632101
+        },
+        {
+          "month_index": 14,
+          "mean_market_change_cad": 162.87793206916922,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.518719952336474
+        },
+        {
+          "month_index": 15,
+          "mean_market_change_cad": 146.92858719725848,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5288585966445626
+        },
+        {
+          "month_index": 16,
+          "mean_market_change_cad": 170.45187859948027,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5252838568159388
+        },
+        {
+          "month_index": 17,
+          "mean_market_change_cad": 171.92497899990505,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5368285536556323
+        },
+        {
+          "month_index": 18,
+          "mean_market_change_cad": 177.58999619109483,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5293082499709086
+        },
+        {
+          "month_index": 19,
+          "mean_market_change_cad": 172.81970618208126,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5532291738714239
+        },
+        {
+          "month_index": 20,
+          "mean_market_change_cad": 202.4083685646977,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5387333115631324
+        },
+        {
+          "month_index": 21,
+          "mean_market_change_cad": 192.98328121034362,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5474670549290538
+        },
+        {
+          "month_index": 22,
+          "mean_market_change_cad": 205.2039814971455,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5475657374808998
+        },
+        {
+          "month_index": 23,
+          "mean_market_change_cad": 193.21747404258676,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5594339404296973
+        },
+        {
+          "month_index": 24,
+          "mean_market_change_cad": 185.11452255932184,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.559802440799452
+        },
+        {
+          "month_index": 25,
+          "mean_market_change_cad": 195.53770026932617,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5659976967860683
+        },
+        {
+          "month_index": 26,
+          "mean_market_change_cad": 225.07400254861298,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5509440337363751
+        },
+        {
+          "month_index": 27,
+          "mean_market_change_cad": 211.4315614068705,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5860976221448198
+        },
+        {
+          "month_index": 28,
+          "mean_market_change_cad": 242.59866285299753,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5819850837202314
+        },
+        {
+          "month_index": 29,
+          "mean_market_change_cad": 256.0883316792093,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5963016134471408
+        },
+        {
+          "month_index": 30,
+          "mean_market_change_cad": 276.21148944148524,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.589258919168634
+        },
+        {
+          "month_index": 31,
+          "mean_market_change_cad": 266.6297563394931,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6052807597866364
+        },
+        {
+          "month_index": 32,
+          "mean_market_change_cad": 262.4314195255339,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6136858482451734
+        },
+        {
+          "month_index": 33,
+          "mean_market_change_cad": 229.6543334877927,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6185855088374868
+        },
+        {
+          "month_index": 34,
+          "mean_market_change_cad": 306.88749906131676,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.614912204896838
+        },
+        {
+          "month_index": 35,
+          "mean_market_change_cad": 271.4309330436677,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6292627981947839
+        },
+        {
+          "month_index": 36,
+          "mean_market_change_cad": 272.9245588469647,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6311218244346745
+        },
+        {
+          "month_index": 37,
+          "mean_market_change_cad": 322.21960020013563,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6173776512452724
+        },
+        {
+          "month_index": 38,
+          "mean_market_change_cad": 291.65662811532644,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6396456810204234
+        },
+        {
+          "month_index": 39,
+          "mean_market_change_cad": 348.66705553106857,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6099632971493684
+        },
+        {
+          "month_index": 40,
+          "mean_market_change_cad": 330.6414898250645,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6601399151875336
+        },
+        {
+          "month_index": 41,
+          "mean_market_change_cad": 340.5323811750462,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6092581021660717
+        },
+        {
+          "month_index": 42,
+          "mean_market_change_cad": 346.91208459581986,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6304001701644859
+        },
+        {
+          "month_index": 43,
+          "mean_market_change_cad": 326.05564962718637,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6570110474636861
+        },
+        {
+          "month_index": 44,
+          "mean_market_change_cad": 358.8259920645128,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6055245205267373
+        },
+        {
+          "month_index": 45,
+          "mean_market_change_cad": 327.05970599757177,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6618649982430481
+        },
+        {
+          "month_index": 46,
+          "mean_market_change_cad": 282.6814768185936,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6606482359928868
+        },
+        {
+          "month_index": 47,
+          "mean_market_change_cad": 384.33665483388165,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6160952141813419
+        },
+        {
+          "month_index": 48,
+          "mean_market_change_cad": 362.85725643555367,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.688944478800272
+        },
+        {
+          "month_index": 49,
+          "mean_market_change_cad": 374.17103686464856,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.678247632626431
+        },
+        {
+          "month_index": 50,
+          "mean_market_change_cad": 366.42340410370997,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6225497075350479
+        },
+        {
+          "month_index": 51,
+          "mean_market_change_cad": 432.15437964722867,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7145741120663581
+        },
+        {
+          "month_index": 52,
+          "mean_market_change_cad": 395.4488400865828,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6862887216904318
+        },
+        {
+          "month_index": 53,
+          "mean_market_change_cad": 389.4089714901112,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6613445834767246
+        },
+        {
+          "month_index": 54,
+          "mean_market_change_cad": 507.49343192386266,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7440268884993104
+        },
+        {
+          "month_index": 55,
+          "mean_market_change_cad": 388.4140197548585,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7202863232527358
+        },
+        {
+          "month_index": 56,
+          "mean_market_change_cad": 461.0135962650605,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6610549972738018
+        },
+        {
+          "month_index": 57,
+          "mean_market_change_cad": 498.9771138683393,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7879187299856473
+        },
+        {
+          "month_index": 58,
+          "mean_market_change_cad": 467.9943714299565,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7738454483183836
+        },
+        {
+          "month_index": 59,
+          "mean_market_change_cad": 461.92828696771306,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6503600342225053
+        },
+        {
+          "month_index": 60,
+          "mean_market_change_cad": 448.97509926842514,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.8214256336416007
+        }
+      ]
+    },
+    "Anchored_Historical": {
+      "starting_account_value_cad": 20089.91008991009,
+      "starting_cash_cad": 10000.000000001291,
+      "cash_target_cad": 10000.0,
+      "fixed_etf_mix": {
+        "XIC": 0.17613315007534802,
+        "XUS": 0.20000000000000048,
+        "XFH": 0.016938377650699346,
+        "XBB": 0.30000000000001653,
+        "CGL.C": 0.19999999999999427,
+        "CGR": 7.050273014123323e-16,
+        "CIF": 0.09599379251884385,
+        "XEC": 0.010934679755096745
+      },
+      "surplus_capital_deployment_fraction": 0.9999999999998722,
+      "curve": [
+        {
+          "month_index": 0,
+          "calendar_month": "2025-12",
+          "p10_cad": 20089.91008991009,
+          "median_cad": 20089.91008991009,
+          "p90_cad": 20089.91008991009,
+          "mean_cad": 20089.91008991009,
+          "median_cash_cad": 10000.000000001291,
+          "cumulative_scheduled_contributions_cad": 0.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 1,
+          "calendar_month": "2026-01",
+          "p10_cad": 20391.55753067206,
+          "median_cad": 20668.47100667923,
+          "p90_cad": 20896.44130160663,
+          "mean_cad": 20660.95122519454,
+          "median_cash_cad": 10000.000000001364,
+          "cumulative_scheduled_contributions_cad": 500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 2,
+          "calendar_month": "2026-02",
+          "p10_cad": 20904.014942995684,
+          "median_cad": 21306.65564502305,
+          "p90_cad": 21594.291543035077,
+          "mean_cad": 21263.5869527749,
+          "median_cash_cad": 10000.000000001444,
+          "cumulative_scheduled_contributions_cad": 1000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 3,
+          "calendar_month": "2026-03",
+          "p10_cad": 21414.166006681586,
+          "median_cad": 21864.051623955536,
+          "p90_cad": 22306.550300314724,
+          "mean_cad": 21866.480818189197,
+          "median_cash_cad": 10000.000000001517,
+          "cumulative_scheduled_contributions_cad": 1500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 4,
+          "calendar_month": "2026-04",
+          "p10_cad": 21925.88151651977,
+          "median_cad": 22476.33318407544,
+          "p90_cad": 23009.658586734666,
+          "mean_cad": 22471.732172262564,
+          "median_cash_cad": 10000.000000001595,
+          "cumulative_scheduled_contributions_cad": 2000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 5,
+          "calendar_month": "2026-05",
+          "p10_cad": 22417.21447783584,
+          "median_cad": 23061.064904644187,
+          "p90_cad": 23668.175588723316,
+          "mean_cad": 23056.088859086394,
+          "median_cash_cad": 10000.00000000167,
+          "cumulative_scheduled_contributions_cad": 2500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 6,
+          "calendar_month": "2026-06",
+          "p10_cad": 22994.19301454977,
+          "median_cad": 23652.298688507173,
+          "p90_cad": 24357.56245843869,
+          "mean_cad": 23664.303846817664,
+          "median_cash_cad": 10000.000000001746,
+          "cumulative_scheduled_contributions_cad": 3000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 7,
+          "calendar_month": "2026-07",
+          "p10_cad": 23480.86780539893,
+          "median_cad": 24268.670135500906,
+          "p90_cad": 25105.129601618715,
+          "mean_cad": 24286.138276686528,
+          "median_cash_cad": 10000.000000001824,
+          "cumulative_scheduled_contributions_cad": 3500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 8,
+          "calendar_month": "2026-08",
+          "p10_cad": 24046.87599309649,
+          "median_cad": 24917.338522755657,
+          "p90_cad": 25789.541326695424,
+          "mean_cad": 24915.844453276746,
+          "median_cash_cad": 10000.000000001906,
+          "cumulative_scheduled_contributions_cad": 4000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 9,
+          "calendar_month": "2026-09",
+          "p10_cad": 24586.689987761154,
+          "median_cad": 25529.12848934882,
+          "p90_cad": 26465.38964320179,
+          "mean_cad": 25532.60975539178,
+          "median_cash_cad": 10000.000000002085,
+          "cumulative_scheduled_contributions_cad": 4500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 10,
+          "calendar_month": "2026-10",
+          "p10_cad": 25132.243702114436,
+          "median_cad": 26156.5923484463,
+          "p90_cad": 27175.94039706763,
+          "mean_cad": 26153.708802586785,
+          "median_cash_cad": 10000.000000002301,
+          "cumulative_scheduled_contributions_cad": 5000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 11,
+          "calendar_month": "2026-11",
+          "p10_cad": 25696.34202613111,
+          "median_cad": 26800.528743097777,
+          "p90_cad": 27926.833996720998,
+          "mean_cad": 26800.71309727541,
+          "median_cash_cad": 10000.00000000237,
+          "cumulative_scheduled_contributions_cad": 5500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 12,
+          "calendar_month": "2026-12",
+          "p10_cad": 26313.600733358056,
+          "median_cad": 27428.060537119643,
+          "p90_cad": 28620.386946619652,
+          "mean_cad": 27459.385562479525,
+          "median_cash_cad": 10500.000000001886,
+          "cumulative_scheduled_contributions_cad": 6000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 13,
+          "calendar_month": "2027-01",
+          "p10_cad": 26850.322100845984,
+          "median_cad": 28071.298765359465,
+          "p90_cad": 29362.98982659904,
+          "mean_cad": 28111.873292090677,
+          "median_cash_cad": 10000.000000002592,
+          "cumulative_scheduled_contributions_cad": 6500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 14,
+          "calendar_month": "2027-02",
+          "p10_cad": 27428.230392564667,
+          "median_cad": 28700.940039816465,
+          "p90_cad": 30124.386253346296,
+          "mean_cad": 28773.31543870289,
+          "median_cash_cad": 10500.000000002043,
+          "cumulative_scheduled_contributions_cad": 7000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 15,
+          "calendar_month": "2027-03",
+          "p10_cad": 27992.08471451819,
+          "median_cad": 29395.480881438183,
+          "p90_cad": 30939.559844651918,
+          "mean_cad": 29419.14298287631,
+          "median_cash_cad": 10000.00000000281,
+          "cumulative_scheduled_contributions_cad": 7500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 16,
+          "calendar_month": "2027-04",
+          "p10_cad": 28577.601548660667,
+          "median_cad": 30034.051926980294,
+          "p90_cad": 31683.657844905963,
+          "mean_cad": 30087.890500147136,
+          "median_cash_cad": 10500.000000002185,
+          "cumulative_scheduled_contributions_cad": 8000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 17,
+          "calendar_month": "2027-05",
+          "p10_cad": 29185.22644674863,
+          "median_cad": 30710.568561721502,
+          "p90_cad": 32352.444078987188,
+          "mean_cad": 30757.98938672828,
+          "median_cash_cad": 10000.000000003052,
+          "cumulative_scheduled_contributions_cad": 8500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 18,
+          "calendar_month": "2027-06",
+          "p10_cad": 29788.840354353557,
+          "median_cad": 31399.090910677252,
+          "p90_cad": 33105.81075346712,
+          "mean_cad": 31434.217652716783,
+          "median_cash_cad": 10500.000000002288,
+          "cumulative_scheduled_contributions_cad": 9000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 19,
+          "calendar_month": "2027-07",
+          "p10_cad": 30220.392639333786,
+          "median_cad": 32104.474619572706,
+          "p90_cad": 33852.474884822215,
+          "mean_cad": 32104.92408028295,
+          "median_cash_cad": 10000.000000003234,
+          "cumulative_scheduled_contributions_cad": 9500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 20,
+          "calendar_month": "2027-08",
+          "p10_cad": 30770.621660173318,
+          "median_cad": 32791.640439691866,
+          "p90_cad": 34639.23883992349,
+          "mean_cad": 32805.19735500831,
+          "median_cash_cad": 10500.00000000243,
+          "cumulative_scheduled_contributions_cad": 10000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 21,
+          "calendar_month": "2027-09",
+          "p10_cad": 31388.11008016369,
+          "median_cad": 33461.752138438314,
+          "p90_cad": 35540.333856177196,
+          "mean_cad": 33496.669420601844,
+          "median_cash_cad": 10000.00000000347,
+          "cumulative_scheduled_contributions_cad": 10500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 22,
+          "calendar_month": "2027-10",
+          "p10_cad": 32028.0288420007,
+          "median_cad": 34118.13247934863,
+          "p90_cad": 36259.993480236604,
+          "mean_cad": 34199.78583852802,
+          "median_cash_cad": 10500.000000002557,
+          "cumulative_scheduled_contributions_cad": 11000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 23,
+          "calendar_month": "2027-11",
+          "p10_cad": 32665.931040877076,
+          "median_cad": 34874.03962080944,
+          "p90_cad": 37183.306999602304,
+          "mean_cad": 34890.87826218185,
+          "median_cash_cad": 10000.00000000371,
+          "cumulative_scheduled_contributions_cad": 11500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 24,
+          "calendar_month": "2027-12",
+          "p10_cad": 33123.84155466135,
+          "median_cad": 35529.58163415044,
+          "p90_cad": 37827.60822889169,
+          "mean_cad": 35574.31820218543,
+          "median_cash_cad": 10500.000000002734,
+          "cumulative_scheduled_contributions_cad": 12000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 25,
+          "calendar_month": "2028-01",
+          "p10_cad": 33707.649373671724,
+          "median_cad": 36279.57876472945,
+          "p90_cad": 38734.5002717249,
+          "mean_cad": 36267.97497422322,
+          "median_cash_cad": 10000.000000003904,
+          "cumulative_scheduled_contributions_cad": 12500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 26,
+          "calendar_month": "2028-02",
+          "p10_cad": 34477.83403958282,
+          "median_cad": 36913.61116428254,
+          "p90_cad": 39489.936610161545,
+          "mean_cad": 36990.84158612478,
+          "median_cash_cad": 10500.00000000287,
+          "cumulative_scheduled_contributions_cad": 13000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 27,
+          "calendar_month": "2028-03",
+          "p10_cad": 34978.365513376775,
+          "median_cad": 37692.36575484557,
+          "p90_cad": 40386.60282340713,
+          "mean_cad": 37700.274200982865,
+          "median_cash_cad": 10000.000000004111,
+          "cumulative_scheduled_contributions_cad": 13500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 28,
+          "calendar_month": "2028-04",
+          "p10_cad": 35662.91058909983,
+          "median_cad": 38397.871843173685,
+          "p90_cad": 41302.20161996567,
+          "mean_cad": 38440.63964291268,
+          "median_cash_cad": 10500.000000003009,
+          "cumulative_scheduled_contributions_cad": 14000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 29,
+          "calendar_month": "2028-05",
+          "p10_cad": 36242.2934473724,
+          "median_cad": 39176.50858470859,
+          "p90_cad": 42243.04511609155,
+          "mean_cad": 39194.082900038586,
+          "median_cash_cad": 10000.000000004358,
+          "cumulative_scheduled_contributions_cad": 14500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 30,
+          "calendar_month": "2028-06",
+          "p10_cad": 37047.84295699993,
+          "median_cad": 39942.44159031355,
+          "p90_cad": 43124.30457210224,
+          "mean_cad": 39967.66867997807,
+          "median_cash_cad": 10500.00000000315,
+          "cumulative_scheduled_contributions_cad": 15000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 31,
+          "calendar_month": "2028-07",
+          "p10_cad": 37612.38586591379,
+          "median_cad": 40633.85989292318,
+          "p90_cad": 44076.04222997588,
+          "mean_cad": 40731.72163598333,
+          "median_cash_cad": 10000.000000004597,
+          "cumulative_scheduled_contributions_cad": 15500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 32,
+          "calendar_month": "2028-08",
+          "p10_cad": 38276.428226946315,
+          "median_cad": 41302.12759716582,
+          "p90_cad": 44734.51835765595,
+          "mean_cad": 41491.78089433975,
+          "median_cash_cad": 10500.000000003261,
+          "cumulative_scheduled_contributions_cad": 16000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 33,
+          "calendar_month": "2028-09",
+          "p10_cad": 38966.78372757777,
+          "median_cad": 42015.16028857166,
+          "p90_cad": 45734.53150720826,
+          "mean_cad": 42219.30360366459,
+          "median_cash_cad": 10000.000000004835,
+          "cumulative_scheduled_contributions_cad": 16500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 34,
+          "calendar_month": "2028-10",
+          "p10_cad": 39507.62086878343,
+          "median_cad": 42813.77550562998,
+          "p90_cad": 46739.49788975416,
+          "mean_cad": 43023.52878534259,
+          "median_cash_cad": 10500.000000003489,
+          "cumulative_scheduled_contributions_cad": 17000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 35,
+          "calendar_month": "2028-11",
+          "p10_cad": 40192.87008686588,
+          "median_cad": 43516.24747820934,
+          "p90_cad": 47577.27089817179,
+          "mean_cad": 43792.23593398584,
+          "median_cash_cad": 10250.000000004351,
+          "cumulative_scheduled_contributions_cad": 17500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 36,
+          "calendar_month": "2028-12",
+          "p10_cad": 40737.16876231128,
+          "median_cad": 44394.123492685205,
+          "p90_cad": 48455.17229093472,
+          "mean_cad": 44562.59833798461,
+          "median_cash_cad": 10500.000000003609,
+          "cumulative_scheduled_contributions_cad": 18000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 37,
+          "calendar_month": "2029-01",
+          "p10_cad": 41355.123214922,
+          "median_cad": 45079.08132940277,
+          "p90_cad": 49562.93122319539,
+          "mean_cad": 45381.187361580116,
+          "median_cash_cad": 10500.000000003842,
+          "cumulative_scheduled_contributions_cad": 18500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 38,
+          "calendar_month": "2029-02",
+          "p10_cad": 42006.92039773825,
+          "median_cad": 46040.58765763829,
+          "p90_cad": 50398.417655244324,
+          "mean_cad": 46169.89649664082,
+          "median_cash_cad": 10500.000000003878,
+          "cumulative_scheduled_contributions_cad": 19000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 39,
+          "calendar_month": "2029-03",
+          "p10_cad": 42694.0241469616,
+          "median_cad": 46805.65150946701,
+          "p90_cad": 51340.07899769505,
+          "mean_cad": 47015.36382658252,
+          "median_cash_cad": 10500.000000004085,
+          "cumulative_scheduled_contributions_cad": 19500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 40,
+          "calendar_month": "2029-04",
+          "p10_cad": 43479.99428765124,
+          "median_cad": 47693.24129196391,
+          "p90_cad": 52571.79292698352,
+          "mean_cad": 47841.544958049555,
+          "median_cash_cad": 10500.000000004176,
+          "cumulative_scheduled_contributions_cad": 20000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 41,
+          "calendar_month": "2029-05",
+          "p10_cad": 44216.43788223706,
+          "median_cad": 48557.965550321314,
+          "p90_cad": 53398.29306853406,
+          "mean_cad": 48678.155987096965,
+          "median_cash_cad": 10500.00000000441,
+          "cumulative_scheduled_contributions_cad": 20500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 42,
+          "calendar_month": "2029-06",
+          "p10_cad": 44908.55027969301,
+          "median_cad": 49277.274281037186,
+          "p90_cad": 54449.49092486227,
+          "mean_cad": 49522.458951443616,
+          "median_cash_cad": 10500.000000004478,
+          "cumulative_scheduled_contributions_cad": 21000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 43,
+          "calendar_month": "2029-07",
+          "p10_cad": 45535.60621916696,
+          "median_cad": 50134.379089945294,
+          "p90_cad": 55303.48801663092,
+          "mean_cad": 50344.666900308104,
+          "median_cash_cad": 10500.00000000466,
+          "cumulative_scheduled_contributions_cad": 21500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 44,
+          "calendar_month": "2029-08",
+          "p10_cad": 46268.106145972684,
+          "median_cad": 50950.22361538507,
+          "p90_cad": 56429.513085172875,
+          "mean_cad": 51200.29128424385,
+          "median_cash_cad": 10500.00000000483,
+          "cumulative_scheduled_contributions_cad": 22000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 45,
+          "calendar_month": "2029-09",
+          "p10_cad": 46877.8413391965,
+          "median_cad": 51851.831964915684,
+          "p90_cad": 57160.516133443336,
+          "mean_cad": 52023.74979523934,
+          "median_cash_cad": 10500.000000004875,
+          "cumulative_scheduled_contributions_cad": 22500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 46,
+          "calendar_month": "2029-10",
+          "p10_cad": 47531.62893656316,
+          "median_cad": 52625.589155032256,
+          "p90_cad": 58297.33943984557,
+          "mean_cad": 52803.686133851785,
+          "median_cash_cad": 10500.00000000505,
+          "cumulative_scheduled_contributions_cad": 23000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 47,
+          "calendar_month": "2029-11",
+          "p10_cad": 48358.93140917271,
+          "median_cad": 53598.58951373938,
+          "p90_cad": 59546.51596198217,
+          "mean_cad": 53684.91512423958,
+          "median_cash_cad": 10500.000000005293,
+          "cumulative_scheduled_contributions_cad": 23500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 48,
+          "calendar_month": "2029-12",
+          "p10_cad": 49134.30963956946,
+          "median_cad": 54375.69046011083,
+          "p90_cad": 60642.65968159683,
+          "mean_cad": 54544.81458471629,
+          "median_cash_cad": 10500.000000005293,
+          "cumulative_scheduled_contributions_cad": 24000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 49,
+          "calendar_month": "2030-01",
+          "p10_cad": 49845.19204606756,
+          "median_cad": 55022.69393593411,
+          "p90_cad": 61745.094993785584,
+          "mean_cad": 55415.4920606539,
+          "median_cash_cad": 10500.000000005492,
+          "cumulative_scheduled_contributions_cad": 24500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 50,
+          "calendar_month": "2030-02",
+          "p10_cad": 50360.56263481809,
+          "median_cad": 56049.73310769782,
+          "p90_cad": 62806.72963142969,
+          "mean_cad": 56277.50043503017,
+          "median_cash_cad": 10500.00000000578,
+          "cumulative_scheduled_contributions_cad": 25000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 51,
+          "calendar_month": "2030-03",
+          "p10_cad": 51373.58474957788,
+          "median_cad": 56832.78729158919,
+          "p90_cad": 63987.18823074575,
+          "mean_cad": 57205.81839327845,
+          "median_cash_cad": 10500.000000005683,
+          "cumulative_scheduled_contributions_cad": 25500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 52,
+          "calendar_month": "2030-04",
+          "p10_cad": 52014.025421412865,
+          "median_cad": 57737.38558619014,
+          "p90_cad": 64704.19837831113,
+          "mean_cad": 58096.76076297664,
+          "median_cash_cad": 10500.00000000593,
+          "cumulative_scheduled_contributions_cad": 26000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 53,
+          "calendar_month": "2030-05",
+          "p10_cad": 52777.36261559264,
+          "median_cad": 58649.72268416686,
+          "p90_cad": 65648.4204258005,
+          "mean_cad": 58981.13690696812,
+          "median_cash_cad": 10500.00000000619,
+          "cumulative_scheduled_contributions_cad": 26500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 54,
+          "calendar_month": "2030-06",
+          "p10_cad": 53576.33282559405,
+          "median_cad": 59707.28864012378,
+          "p90_cad": 66917.633837293,
+          "mean_cad": 59983.72637800428,
+          "median_cash_cad": 10500.00000000606,
+          "cumulative_scheduled_contributions_cad": 27000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 55,
+          "calendar_month": "2030-07",
+          "p10_cad": 54370.95386077174,
+          "median_cad": 60486.54090823466,
+          "p90_cad": 68210.31539267629,
+          "mean_cad": 60867.82915779483,
+          "median_cash_cad": 10500.000000006297,
+          "cumulative_scheduled_contributions_cad": 27500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 56,
+          "calendar_month": "2030-08",
+          "p10_cad": 55111.25592562419,
+          "median_cad": 61367.05017157707,
+          "p90_cad": 69251.73078069172,
+          "mean_cad": 61823.77463062432,
+          "median_cash_cad": 10500.00000000658,
+          "cumulative_scheduled_contributions_cad": 28000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 57,
+          "calendar_month": "2030-09",
+          "p10_cad": 55966.34953801536,
+          "median_cad": 62450.84532706116,
+          "p90_cad": 70134.25567026967,
+          "mean_cad": 62817.947602234744,
+          "median_cash_cad": 10500.00000000645,
+          "cumulative_scheduled_contributions_cad": 28500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 58,
+          "calendar_month": "2030-10",
+          "p10_cad": 56723.87892535764,
+          "median_cad": 63489.752261391215,
+          "p90_cad": 71472.11596986213,
+          "mean_cad": 63780.17351331997,
+          "median_cash_cad": 10500.000000006674,
+          "cumulative_scheduled_contributions_cad": 29000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 59,
+          "calendar_month": "2030-11",
+          "p10_cad": 57485.25386157875,
+          "median_cad": 64364.335226382565,
+          "p90_cad": 72672.19542629406,
+          "mean_cad": 64736.28647894929,
+          "median_cash_cad": 10500.000000006989,
+          "cumulative_scheduled_contributions_cad": 29500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 60,
+          "calendar_month": "2030-12",
+          "p10_cad": 58275.68148397492,
+          "median_cad": 65325.224778237134,
+          "p90_cad": 73822.878188665,
+          "mean_cad": 65681.54050296001,
+          "median_cash_cad": 10500.000000006774,
+          "cumulative_scheduled_contributions_cad": 30000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        }
+      ],
+      "terminal": {
+        "month_index": 60,
+        "calendar_month": "2030-12",
+        "p10_cad": 58275.68148397492,
+        "median_cad": 65325.224778237134,
+        "p90_cad": 73822.878188665,
+        "mean_cad": 65681.54050296001,
+        "median_cash_cad": 10500.000000006774,
+        "cumulative_scheduled_contributions_cad": 30000.0,
+        "cumulative_requested_withdrawals_cad": 0.0,
+        "mean_future_trading_cost_cad": 35.82341477126117,
+        "mean_unfunded_withdrawals_cad": 0.0,
+        "fraction_paths_with_unfunded_withdrawals": 0.0,
+        "fraction_paths_terminal_cash_below_target": 0.0
+      },
+      "monthly_accounting_audit": [
+        {
+          "month_index": 1,
+          "mean_market_change_cad": 71.55230272575005,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5111674412999424
+        },
+        {
+          "month_index": 2,
+          "mean_market_change_cad": 103.14697112497518,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.511243544619348
+        },
+        {
+          "month_index": 3,
+          "mean_market_change_cad": 103.40686661957297,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5130012052742527
+        },
+        {
+          "month_index": 4,
+          "mean_market_change_cad": 105.77089013779728,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5195360644262537
+        },
+        {
+          "month_index": 5,
+          "mean_market_change_cad": 84.87648308495454,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5197962611261182
+        },
+        {
+          "month_index": 6,
+          "mean_market_change_cad": 108.734559336315,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.519571605044935
+        },
+        {
+          "month_index": 7,
+          "mean_market_change_cad": 122.31381864126298,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.47938877239959643
+        },
+        {
+          "month_index": 8,
+          "mean_market_change_cad": 130.1176036068258,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4114270166079858
+        },
+        {
+          "month_index": 9,
+          "mean_market_change_cad": 117.23231934164097,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.46701722660887657
+        },
+        {
+          "month_index": 10,
+          "mean_market_change_cad": 121.58195544180789,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4829082468004018
+        },
+        {
+          "month_index": 11,
+          "mean_market_change_cad": 147.52514585630288,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5208511676817538
+        },
+        {
+          "month_index": 12,
+          "mean_market_change_cad": 159.1735223291593,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.501057125040379
+        },
+        {
+          "month_index": 13,
+          "mean_market_change_cad": 153.0217150027385,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5339853915896152
+        },
+        {
+          "month_index": 14,
+          "mean_market_change_cad": 161.9575607247944,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5154141125773246
+        },
+        {
+          "month_index": 15,
+          "mean_market_change_cad": 146.3600480592093,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5325038857937325
+        },
+        {
+          "month_index": 16,
+          "mean_market_change_cad": 169.26985703605087,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5223397652283758
+        },
+        {
+          "month_index": 17,
+          "mean_market_change_cad": 170.63883451090433,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5399479297567407
+        },
+        {
+          "month_index": 18,
+          "mean_market_change_cad": 176.75433349932473,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5260675108236899
+        },
+        {
+          "month_index": 19,
+          "mean_market_change_cad": 171.2634265007732,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5569989346034749
+        },
+        {
+          "month_index": 20,
+          "mean_market_change_cad": 200.80909996203334,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.535825236669245
+        },
+        {
+          "month_index": 21,
+          "mean_market_change_cad": 192.02344042947476,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5513748359438168
+        },
+        {
+          "month_index": 22,
+          "mean_market_change_cad": 203.66064667033828,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5442287441697186
+        },
+        {
+          "month_index": 23,
+          "mean_market_change_cad": 191.65503308106682,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5626094272374891
+        },
+        {
+          "month_index": 24,
+          "mean_market_change_cad": 183.99799601158287,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5580560079973554
+        },
+        {
+          "month_index": 25,
+          "mean_market_change_cad": 194.22684875488022,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5700767170839102
+        },
+        {
+          "month_index": 26,
+          "mean_market_change_cad": 223.41438037049753,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5477684689503441
+        },
+        {
+          "month_index": 27,
+          "mean_market_change_cad": 210.02202794624918,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5894130881597738
+        },
+        {
+          "month_index": 28,
+          "mean_market_change_cad": 240.9453377577151,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5798958278910632
+        },
+        {
+          "month_index": 29,
+          "mean_market_change_cad": 254.04431671524097,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6010595893454542
+        },
+        {
+          "month_index": 30,
+          "mean_market_change_cad": 274.1707051425289,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.584925203035821
+        },
+        {
+          "month_index": 31,
+          "mean_market_change_cad": 264.661373890301,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6084178850516315
+        },
+        {
+          "month_index": 32,
+          "mean_market_change_cad": 260.6695642049507,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6103058485261095
+        },
+        {
+          "month_index": 33,
+          "mean_market_change_cad": 228.1456020745503,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6228927497119703
+        },
+        {
+          "month_index": 34,
+          "mean_market_change_cad": 304.83761320176546,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6124315237615585
+        },
+        {
+          "month_index": 35,
+          "mean_market_change_cad": 269.3416279986792,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6344793554342779
+        },
+        {
+          "month_index": 36,
+          "mean_market_change_cad": 270.9936885309718,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6312845322038947
+        },
+        {
+          "month_index": 37,
+          "mean_market_change_cad": 319.2071119698903,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6180883743774355
+        },
+        {
+          "month_index": 38,
+          "mean_market_change_cad": 289.3516106937308,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6424756330365393
+        },
+        {
+          "month_index": 39,
+          "mean_market_change_cad": 346.08537312698104,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6180431852744558
+        },
+        {
+          "month_index": 40,
+          "mean_market_change_cad": 326.82988403989435,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6487525728542975
+        },
+        {
+          "month_index": 41,
+          "mean_market_change_cad": 337.22430839236694,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6132793449651983
+        },
+        {
+          "month_index": 42,
+          "mean_market_change_cad": 344.93943390070484,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6364695540557458
+        },
+        {
+          "month_index": 43,
+          "mean_market_change_cad": 322.8560956563188,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6481467918277724
+        },
+        {
+          "month_index": 44,
+          "mean_market_change_cad": 356.2439529812754,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6195690455226547
+        },
+        {
+          "month_index": 45,
+          "mean_market_change_cad": 324.1190845906487,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.660573595168386
+        },
+        {
+          "month_index": 46,
+          "mean_market_change_cad": 280.58390208223636,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6475634697911189
+        },
+        {
+          "month_index": 47,
+          "mean_market_change_cad": 381.860132162038,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.631141774245549
+        },
+        {
+          "month_index": 48,
+          "mean_market_change_cad": 360.59048458566775,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6910241089538505
+        },
+        {
+          "month_index": 49,
+          "mean_market_change_cad": 371.34034493088825,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6628689932732279
+        },
+        {
+          "month_index": 50,
+          "mean_market_change_cad": 362.6500765343837,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6417021581192293
+        },
+        {
+          "month_index": 51,
+          "mean_market_change_cad": 429.02857658260484,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7106183343287366
+        },
+        {
+          "month_index": 52,
+          "mean_market_change_cad": 391.613186196293,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6708164981010705
+        },
+        {
+          "month_index": 53,
+          "mean_market_change_cad": 385.06054884076565,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6844048492864623
+        },
+        {
+          "month_index": 54,
+          "mean_market_change_cad": 503.33394547957,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7444744434106639
+        },
+        {
+          "month_index": 55,
+          "mean_market_change_cad": 384.8031658612201,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7003860706549733
+        },
+        {
+          "month_index": 56,
+          "mean_market_change_cad": 456.6220099230398,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6765370935586902
+        },
+        {
+          "month_index": 57,
+          "mean_market_change_cad": 494.9570889270862,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7841173166644139
+        },
+        {
+          "month_index": 58,
+          "mean_market_change_cad": 462.9815155916658,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7556045064442692
+        },
+        {
+          "month_index": 59,
+          "mean_market_change_cad": 456.7858340984416,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6728684691181226
+        },
+        {
+          "month_index": 60,
+          "mean_market_change_cad": 446.0686443504653,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.8146203397520733
+        }
+      ]
+    },
+    "Markowitz": {
+      "starting_account_value_cad": 20089.91008991009,
+      "starting_cash_cad": 10000.000000000136,
+      "cash_target_cad": 10000.0,
+      "fixed_etf_mix": {
+        "XIC": 0.0,
+        "XUS": 0.38809231222489005,
+        "XFH": 0.0,
+        "XBB": 4.456193996515845e-16,
+        "CGL.C": 0.5973267326732717,
+        "CGR": 0.0,
+        "CIF": 0.014580955101837656,
+        "XEC": 0.0
+      },
+      "surplus_capital_deployment_fraction": 0.9999999999999867,
+      "curve": [
+        {
+          "month_index": 0,
+          "calendar_month": "2025-12",
+          "p10_cad": 20089.91008991009,
+          "median_cad": 20089.91008991009,
+          "p90_cad": 20089.91008991009,
+          "mean_cad": 20089.91008991009,
+          "median_cash_cad": 10000.000000000136,
+          "cumulative_scheduled_contributions_cad": 0.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 1,
+          "calendar_month": "2026-01",
+          "p10_cad": 20408.173258528524,
+          "median_cad": 20697.440782347418,
+          "p90_cad": 21051.151228038372,
+          "mean_cad": 20697.206440132886,
+          "median_cash_cad": 10180.635115781226,
+          "cumulative_scheduled_contributions_cad": 500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 2,
+          "calendar_month": "2026-02",
+          "p10_cad": 20862.776202745776,
+          "median_cad": 21317.75179359505,
+          "p90_cad": 21800.870484308456,
+          "mean_cad": 21332.652676538077,
+          "median_cash_cad": 10365.070161996739,
+          "cumulative_scheduled_contributions_cad": 1000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 3,
+          "calendar_month": "2026-03",
+          "p10_cad": 21380.30838303775,
+          "median_cad": 21969.64219255145,
+          "p90_cad": 22616.057992677343,
+          "mean_cad": 21966.647598569998,
+          "median_cash_cad": 10558.894604379524,
+          "cumulative_scheduled_contributions_cad": 1500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 4,
+          "calendar_month": "2026-04",
+          "p10_cad": 21868.616839611917,
+          "median_cad": 22605.336644172443,
+          "p90_cad": 23346.587150179414,
+          "mean_cad": 22609.93120042243,
+          "median_cash_cad": 10747.903558658525,
+          "cumulative_scheduled_contributions_cad": 2000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 5,
+          "calendar_month": "2026-05",
+          "p10_cad": 22377.459725308967,
+          "median_cad": 23205.967090465587,
+          "p90_cad": 24081.584951574823,
+          "mean_cad": 23224.082422980995,
+          "median_cash_cad": 10926.48704679896,
+          "cumulative_scheduled_contributions_cad": 2500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 6,
+          "calendar_month": "2026-06",
+          "p10_cad": 22932.71927272875,
+          "median_cad": 23825.89685758311,
+          "p90_cad": 24796.749233182985,
+          "mean_cad": 23859.82324460596,
+          "median_cash_cad": 11110.808738942917,
+          "cumulative_scheduled_contributions_cad": 3000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 7,
+          "calendar_month": "2026-07",
+          "p10_cad": 23497.82295088522,
+          "median_cad": 24462.789284011273,
+          "p90_cad": 25556.049522067715,
+          "mean_cad": 24521.465353382588,
+          "median_cash_cad": 11300.173883157157,
+          "cumulative_scheduled_contributions_cad": 3500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 8,
+          "calendar_month": "2026-08",
+          "p10_cad": 24145.497169307793,
+          "median_cad": 25140.189519336207,
+          "p90_cad": 26356.087842373174,
+          "mean_cad": 25192.00588344884,
+          "median_cash_cad": 11501.583081838431,
+          "cumulative_scheduled_contributions_cad": 4000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 9,
+          "calendar_month": "2026-09",
+          "p10_cad": 24633.97657188969,
+          "median_cad": 25806.885705985453,
+          "p90_cad": 27117.79062214043,
+          "mean_cad": 25837.553066452296,
+          "median_cash_cad": 11699.809680700586,
+          "cumulative_scheduled_contributions_cad": 4500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 10,
+          "calendar_month": "2026-10",
+          "p10_cad": 25198.23031299016,
+          "median_cad": 26460.36886571364,
+          "p90_cad": 27863.62398645086,
+          "mean_cad": 26491.389922120758,
+          "median_cash_cad": 11894.107693439575,
+          "cumulative_scheduled_contributions_cad": 5000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 11,
+          "calendar_month": "2026-11",
+          "p10_cad": 25829.004123252234,
+          "median_cad": 27146.92964108612,
+          "p90_cad": 28667.045129431317,
+          "mean_cad": 27181.946600225703,
+          "median_cash_cad": 12098.240565562708,
+          "cumulative_scheduled_contributions_cad": 5500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 12,
+          "calendar_month": "2026-12",
+          "p10_cad": 26425.52887448584,
+          "median_cad": 27829.669296360582,
+          "p90_cad": 29403.876691583195,
+          "mean_cad": 27874.03862703132,
+          "median_cash_cad": 12301.23731653194,
+          "cumulative_scheduled_contributions_cad": 6000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 13,
+          "calendar_month": "2027-01",
+          "p10_cad": 27000.234683147926,
+          "median_cad": 28523.29280643205,
+          "p90_cad": 30205.096172661328,
+          "mean_cad": 28573.824320638963,
+          "median_cash_cad": 12507.470128486862,
+          "cumulative_scheduled_contributions_cad": 6500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 14,
+          "calendar_month": "2027-02",
+          "p10_cad": 27603.051889461483,
+          "median_cad": 29191.37038393321,
+          "p90_cad": 30966.266973269954,
+          "mean_cad": 29272.03512668412,
+          "median_cash_cad": 12706.107451777558,
+          "cumulative_scheduled_contributions_cad": 7000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 15,
+          "calendar_month": "2027-03",
+          "p10_cad": 28217.85406302328,
+          "median_cad": 29900.59782956751,
+          "p90_cad": 31779.609982274986,
+          "mean_cad": 29957.60943038463,
+          "median_cash_cad": 12916.979730910218,
+          "cumulative_scheduled_contributions_cad": 7500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 16,
+          "calendar_month": "2027-04",
+          "p10_cad": 28813.52217744082,
+          "median_cad": 30623.042338958952,
+          "p90_cad": 32520.95024595309,
+          "mean_cad": 30670.25897889196,
+          "median_cash_cad": 13131.781796425328,
+          "cumulative_scheduled_contributions_cad": 8000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 17,
+          "calendar_month": "2027-05",
+          "p10_cad": 29450.89485321592,
+          "median_cad": 31335.970884541377,
+          "p90_cad": 33353.57846983459,
+          "mean_cad": 31383.585311222803,
+          "median_cash_cad": 13343.754511512861,
+          "cumulative_scheduled_contributions_cad": 8500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 18,
+          "calendar_month": "2027-06",
+          "p10_cad": 30098.113168315725,
+          "median_cad": 32047.89653282125,
+          "p90_cad": 34209.474938191604,
+          "mean_cad": 32102.3408790539,
+          "median_cash_cad": 13555.429038422219,
+          "cumulative_scheduled_contributions_cad": 9000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 19,
+          "calendar_month": "2027-07",
+          "p10_cad": 30686.47052396107,
+          "median_cad": 32768.56342076316,
+          "p90_cad": 35025.135596845226,
+          "mean_cad": 32828.898043809175,
+          "median_cash_cad": 13769.702569559806,
+          "cumulative_scheduled_contributions_cad": 9500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 20,
+          "calendar_month": "2027-08",
+          "p10_cad": 31322.270696006643,
+          "median_cad": 33496.23728536206,
+          "p90_cad": 35891.71965416442,
+          "mean_cad": 33569.748458996,
+          "median_cash_cad": 13986.059462172736,
+          "cumulative_scheduled_contributions_cad": 10000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 21,
+          "calendar_month": "2027-09",
+          "p10_cad": 31891.03057960127,
+          "median_cad": 34212.4307432667,
+          "p90_cad": 36937.23226675885,
+          "mean_cad": 34297.70755914265,
+          "median_cash_cad": 14199.002922973496,
+          "cumulative_scheduled_contributions_cad": 10500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 22,
+          "calendar_month": "2027-10",
+          "p10_cad": 32600.074888400664,
+          "median_cad": 34971.111997249434,
+          "p90_cad": 37705.506987702815,
+          "mean_cad": 35041.89114376783,
+          "median_cash_cad": 14424.57914136065,
+          "cumulative_scheduled_contributions_cad": 11000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 23,
+          "calendar_month": "2027-11",
+          "p10_cad": 33202.53518092737,
+          "median_cad": 35724.67412356284,
+          "p90_cad": 38502.73188956486,
+          "mean_cad": 35763.00467847854,
+          "median_cash_cad": 14648.633306243744,
+          "cumulative_scheduled_contributions_cad": 11500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 24,
+          "calendar_month": "2027-12",
+          "p10_cad": 33791.84727696253,
+          "median_cad": 36483.09626321581,
+          "p90_cad": 39356.90415828809,
+          "mean_cad": 36498.1774252464,
+          "median_cash_cad": 14874.132483013835,
+          "cumulative_scheduled_contributions_cad": 12000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 25,
+          "calendar_month": "2028-01",
+          "p10_cad": 34472.56413138838,
+          "median_cad": 37075.85310424723,
+          "p90_cad": 40245.42917923041,
+          "mean_cad": 37232.66973832966,
+          "median_cash_cad": 15050.37493782744,
+          "cumulative_scheduled_contributions_cad": 12500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 26,
+          "calendar_month": "2028-02",
+          "p10_cad": 34985.430122617734,
+          "median_cad": 37849.57411892322,
+          "p90_cad": 41105.493194489165,
+          "mean_cad": 37995.6670001138,
+          "median_cash_cad": 15280.422879121705,
+          "cumulative_scheduled_contributions_cad": 13000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 27,
+          "calendar_month": "2028-03",
+          "p10_cad": 35660.538984909246,
+          "median_cad": 38614.25805032792,
+          "p90_cad": 41990.950814727235,
+          "mean_cad": 38738.59092818913,
+          "median_cash_cad": 15507.783853974019,
+          "cumulative_scheduled_contributions_cad": 13500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 28,
+          "calendar_month": "2028-04",
+          "p10_cad": 36353.19403839742,
+          "median_cad": 39510.914764851004,
+          "p90_cad": 42871.38366859943,
+          "mean_cad": 39529.857880513024,
+          "median_cash_cad": 15774.383865232727,
+          "cumulative_scheduled_contributions_cad": 14000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 29,
+          "calendar_month": "2028-05",
+          "p10_cad": 37019.073568392276,
+          "median_cad": 40191.84834864134,
+          "p90_cad": 43781.98272793849,
+          "mean_cad": 40319.98500862524,
+          "median_cash_cad": 15976.843622868611,
+          "cumulative_scheduled_contributions_cad": 14500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 30,
+          "calendar_month": "2028-06",
+          "p10_cad": 37695.730068754434,
+          "median_cad": 40981.52016371967,
+          "p90_cad": 44718.77567115195,
+          "mean_cad": 41137.52109501116,
+          "median_cash_cad": 16211.634163530023,
+          "cumulative_scheduled_contributions_cad": 15000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 31,
+          "calendar_month": "2028-07",
+          "p10_cad": 38443.44583252769,
+          "median_cad": 41782.05609225067,
+          "p90_cad": 45681.32859221127,
+          "mean_cad": 41933.08637862505,
+          "median_cash_cad": 16449.654895547712,
+          "cumulative_scheduled_contributions_cad": 15500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 32,
+          "calendar_month": "2028-08",
+          "p10_cad": 39125.073258752425,
+          "median_cad": 42553.16815369832,
+          "p90_cad": 46513.923815060436,
+          "mean_cad": 42764.365917789226,
+          "median_cash_cad": 16678.9271253029,
+          "cumulative_scheduled_contributions_cad": 16000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 33,
+          "calendar_month": "2028-09",
+          "p10_cad": 39970.46586909457,
+          "median_cad": 43301.223463848,
+          "p90_cad": 47448.91788062086,
+          "mean_cad": 43551.754406652864,
+          "median_cash_cad": 16901.343966528602,
+          "cumulative_scheduled_contributions_cad": 16500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 34,
+          "calendar_month": "2028-10",
+          "p10_cad": 40548.47863341974,
+          "median_cad": 44187.07552782057,
+          "p90_cad": 48419.757211223536,
+          "mean_cad": 44399.507862390565,
+          "median_cash_cad": 17176.349997793935,
+          "cumulative_scheduled_contributions_cad": 17000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 35,
+          "calendar_month": "2028-11",
+          "p10_cad": 41228.7895095671,
+          "median_cad": 45008.57567501288,
+          "p90_cad": 49509.85655490806,
+          "mean_cad": 45201.590911904175,
+          "median_cash_cad": 17492.97179990849,
+          "cumulative_scheduled_contributions_cad": 17500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 36,
+          "calendar_month": "2028-12",
+          "p10_cad": 41799.050838456285,
+          "median_cad": 45895.12407706736,
+          "p90_cad": 50354.2811128031,
+          "mean_cad": 46006.688750754976,
+          "median_cash_cad": 17834.664438284326,
+          "cumulative_scheduled_contributions_cad": 18000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 37,
+          "calendar_month": "2029-01",
+          "p10_cad": 42533.73384390866,
+          "median_cad": 46661.20265302305,
+          "p90_cad": 51372.30638856228,
+          "mean_cad": 46859.11574702288,
+          "median_cash_cad": 18129.92571134611,
+          "cumulative_scheduled_contributions_cad": 18500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 38,
+          "calendar_month": "2029-02",
+          "p10_cad": 43352.63841931223,
+          "median_cad": 47442.338441231346,
+          "p90_cad": 52443.55996580236,
+          "mean_cad": 47706.85166777005,
+          "median_cash_cad": 18430.99032077313,
+          "cumulative_scheduled_contributions_cad": 19000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 39,
+          "calendar_month": "2029-03",
+          "p10_cad": 44146.1962515049,
+          "median_cad": 48409.54728961981,
+          "p90_cad": 53294.075918596005,
+          "mean_cad": 48591.4335635065,
+          "median_cash_cad": 18803.77103133606,
+          "cumulative_scheduled_contributions_cad": 19500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 40,
+          "calendar_month": "2029-04",
+          "p10_cad": 44913.44142875694,
+          "median_cad": 49281.098246559224,
+          "p90_cad": 54454.35314052416,
+          "mean_cad": 49462.04551509225,
+          "median_cash_cad": 19139.68336873973,
+          "cumulative_scheduled_contributions_cad": 20000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 41,
+          "calendar_month": "2029-05",
+          "p10_cad": 45809.064616141244,
+          "median_cad": 50164.46508966564,
+          "p90_cad": 55533.43387178953,
+          "mean_cad": 50332.558494580015,
+          "median_cash_cad": 19480.149773704507,
+          "cumulative_scheduled_contributions_cad": 20500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 42,
+          "calendar_month": "2029-06",
+          "p10_cad": 46544.128774343786,
+          "median_cad": 50977.58948505783,
+          "p90_cad": 56381.3986256221,
+          "mean_cad": 51222.01481569671,
+          "median_cash_cad": 19793.543401559964,
+          "cumulative_scheduled_contributions_cad": 21000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 43,
+          "calendar_month": "2029-07",
+          "p10_cad": 47091.46443089351,
+          "median_cad": 51921.93722317562,
+          "p90_cad": 57399.94153985365,
+          "mean_cad": 52087.020966330725,
+          "median_cash_cad": 20157.51300483706,
+          "cumulative_scheduled_contributions_cad": 21500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 44,
+          "calendar_month": "2029-08",
+          "p10_cad": 47935.52309259368,
+          "median_cad": 52783.55997347797,
+          "p90_cad": 58576.97074480294,
+          "mean_cad": 52996.66477405912,
+          "median_cash_cad": 20489.598822321117,
+          "cumulative_scheduled_contributions_cad": 22000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 45,
+          "calendar_month": "2029-09",
+          "p10_cad": 48624.53383042403,
+          "median_cad": 53769.77683005654,
+          "p90_cad": 59481.49034571986,
+          "mean_cad": 53868.352362330115,
+          "median_cash_cad": 20869.705581246104,
+          "cumulative_scheduled_contributions_cad": 22500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 46,
+          "calendar_month": "2029-10",
+          "p10_cad": 49371.607417789244,
+          "median_cad": 54496.3018739355,
+          "p90_cad": 60418.78184833154,
+          "mean_cad": 54702.31382458465,
+          "median_cash_cad": 21149.722169752524,
+          "cumulative_scheduled_contributions_cad": 23000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 47,
+          "calendar_month": "2029-11",
+          "p10_cad": 50140.16040102544,
+          "median_cad": 55435.706159851296,
+          "p90_cad": 61683.64823238328,
+          "mean_cad": 55625.23930204244,
+          "median_cash_cad": 21511.78647240343,
+          "cumulative_scheduled_contributions_cad": 23500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 48,
+          "calendar_month": "2029-12",
+          "p10_cad": 50726.94183883129,
+          "median_cad": 56259.28159257593,
+          "p90_cad": 62806.04335753452,
+          "mean_cad": 56521.16369525519,
+          "median_cash_cad": 21829.208129085746,
+          "cumulative_scheduled_contributions_cad": 24000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 49,
+          "calendar_month": "2030-01",
+          "p10_cad": 51664.9521653718,
+          "median_cad": 57220.51863961134,
+          "p90_cad": 63906.05210499704,
+          "mean_cad": 57450.760348759795,
+          "median_cash_cad": 22199.687193674858,
+          "cumulative_scheduled_contributions_cad": 24500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 50,
+          "calendar_month": "2030-02",
+          "p10_cad": 52466.67260019047,
+          "median_cad": 58000.89718479509,
+          "p90_cad": 64922.1390578911,
+          "mean_cad": 58361.29923480389,
+          "median_cash_cad": 22500.459947218602,
+          "cumulative_scheduled_contributions_cad": 25000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 51,
+          "calendar_month": "2030-03",
+          "p10_cad": 53173.66067697267,
+          "median_cad": 58810.38585701995,
+          "p90_cad": 66263.59032816869,
+          "mean_cad": 59329.04242165031,
+          "median_cash_cad": 22812.45229812339,
+          "cumulative_scheduled_contributions_cad": 25500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 52,
+          "calendar_month": "2030-04",
+          "p10_cad": 53888.09605140701,
+          "median_cad": 59786.97068642307,
+          "p90_cad": 67378.43354154649,
+          "mean_cad": 60251.31513507605,
+          "median_cash_cad": 23188.846690333972,
+          "cumulative_scheduled_contributions_cad": 26000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 53,
+          "calendar_month": "2030-05",
+          "p10_cad": 54662.439644791724,
+          "median_cad": 60703.4473683095,
+          "p90_cad": 68251.15962352547,
+          "mean_cad": 61219.238010414454,
+          "median_cash_cad": 23542.07425773808,
+          "cumulative_scheduled_contributions_cad": 26500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 54,
+          "calendar_month": "2030-06",
+          "p10_cad": 55542.92419027965,
+          "median_cad": 61726.53515251456,
+          "p90_cad": 69453.08346668669,
+          "mean_cad": 62243.93225442787,
+          "median_cash_cad": 23936.39177437337,
+          "cumulative_scheduled_contributions_cad": 27000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 55,
+          "calendar_month": "2030-07",
+          "p10_cad": 56330.47846133225,
+          "median_cad": 62656.85689884469,
+          "p90_cad": 70631.70330992978,
+          "mean_cad": 63155.90658484168,
+          "median_cash_cad": 24294.95549329192,
+          "cumulative_scheduled_contributions_cad": 27500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 56,
+          "calendar_month": "2030-08",
+          "p10_cad": 57249.39817804569,
+          "median_cad": 63676.359146937684,
+          "p90_cad": 71901.1399497659,
+          "mean_cad": 64143.74590933639,
+          "median_cash_cad": 24687.89107602345,
+          "cumulative_scheduled_contributions_cad": 28000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 57,
+          "calendar_month": "2030-09",
+          "p10_cad": 58166.30259100219,
+          "median_cad": 64795.54820094348,
+          "p90_cad": 72919.98034971603,
+          "mean_cad": 65151.05539891599,
+          "median_cash_cad": 25119.247852278837,
+          "cumulative_scheduled_contributions_cad": 28500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 58,
+          "calendar_month": "2030-10",
+          "p10_cad": 58958.65523764551,
+          "median_cad": 65784.38154152773,
+          "p90_cad": 73853.77500732978,
+          "mean_cad": 66148.33799693748,
+          "median_cash_cad": 25500.363053970286,
+          "cumulative_scheduled_contributions_cad": 29000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 59,
+          "calendar_month": "2030-11",
+          "p10_cad": 59970.62831103562,
+          "median_cad": 66583.28703849997,
+          "p90_cad": 75276.57157308947,
+          "mean_cad": 67118.46933634474,
+          "median_cash_cad": 25808.276447577213,
+          "cumulative_scheduled_contributions_cad": 29500.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        },
+        {
+          "month_index": 60,
+          "calendar_month": "2030-12",
+          "p10_cad": 60587.99101418756,
+          "median_cad": 67468.3802619648,
+          "p90_cad": 76356.41688300033,
+          "mean_cad": 68084.25511186499,
+          "median_cash_cad": 26149.40823241086,
+          "cumulative_scheduled_contributions_cad": 30000.0,
+          "cumulative_requested_withdrawals_cad": 0.0
+        }
+      ],
+      "terminal": {
+        "month_index": 60,
+        "calendar_month": "2030-12",
+        "p10_cad": 60587.99101418756,
+        "median_cad": 67468.3802619648,
+        "p90_cad": 76356.41688300033,
+        "mean_cad": 68084.25511186499,
+        "median_cash_cad": 26149.40823241086,
+        "cumulative_scheduled_contributions_cad": 30000.0,
+        "cumulative_requested_withdrawals_cad": 0.0,
+        "mean_future_trading_cost_cad": 38.01162947244427,
+        "mean_unfunded_withdrawals_cad": 0.0,
+        "fraction_paths_with_unfunded_withdrawals": 0.0,
+        "fraction_paths_terminal_cash_below_target": 0.0
+      },
+      "monthly_accounting_audit": [
+        {
+          "month_index": 1,
+          "mean_market_change_cad": 107.6830112116356,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.38666098884031097
+        },
+        {
+          "month_index": 2,
+          "mean_market_change_cad": 135.83078799865362,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.3845515934597181
+        },
+        {
+          "month_index": 3,
+          "mean_market_change_cad": 134.3791782563438,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.38425622442404417
+        },
+        {
+          "month_index": 4,
+          "mean_market_change_cad": 143.6828741593943,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.39927230696412214
+        },
+        {
+          "month_index": 5,
+          "mean_market_change_cad": 114.55241414945614,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4011915908894076
+        },
+        {
+          "month_index": 6,
+          "mean_market_change_cad": 136.14876551871302,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4079438937468335
+        },
+        {
+          "month_index": 7,
+          "mean_market_change_cad": 162.0637539652085,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.42164518858280087
+        },
+        {
+          "month_index": 8,
+          "mean_market_change_cad": 170.96244320055948,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.42191313430420857
+        },
+        {
+          "month_index": 9,
+          "mean_market_change_cad": 145.95899620173464,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.41181319828493496
+        },
+        {
+          "month_index": 10,
+          "mean_market_change_cad": 154.26486736619688,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4280116977324051
+        },
+        {
+          "month_index": 11,
+          "mean_market_change_cad": 190.99987653268948,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.44319842774506446
+        },
+        {
+          "month_index": 12,
+          "mean_market_change_cad": 192.52592013749037,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.43389333186597473
+        },
+        {
+          "month_index": 13,
+          "mean_market_change_cad": 200.25479091907118,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4690973114359458
+        },
+        {
+          "month_index": 14,
+          "mean_market_change_cad": 198.66363305115098,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.45282700599173753
+        },
+        {
+          "month_index": 15,
+          "mean_market_change_cad": 186.03891124291778,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4646075424106082
+        },
+        {
+          "month_index": 16,
+          "mean_market_change_cad": 213.128138408083,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.47858990074850316
+        },
+        {
+          "month_index": 17,
+          "mean_market_change_cad": 213.8079095399435,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4815772091036857
+        },
+        {
+          "month_index": 18,
+          "mean_market_change_cad": 219.2466549773124,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.4910871462122675
+        },
+        {
+          "month_index": 19,
+          "mean_market_change_cad": 227.0692800067693,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.512115251492766
+        },
+        {
+          "month_index": 20,
+          "mean_market_change_cad": 241.35863415479392,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5082189679716309
+        },
+        {
+          "month_index": 21,
+          "mean_market_change_cad": 228.47252656876796,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5134264221158433
+        },
+        {
+          "month_index": 22,
+          "mean_market_change_cad": 244.70637487079824,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5227902456205838
+        },
+        {
+          "month_index": 23,
+          "mean_market_change_cad": 221.6580782728519,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5445435621404383
+        },
+        {
+          "month_index": 24,
+          "mean_market_change_cad": 235.7186781984357,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.545931430572858
+        },
+        {
+          "month_index": 25,
+          "mean_market_change_cad": 235.01709152252232,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5247784392587289
+        },
+        {
+          "month_index": 26,
+          "mean_market_change_cad": 263.58819205592965,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5909302717962338
+        },
+        {
+          "month_index": 27,
+          "mean_market_change_cad": 243.48798195707343,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5640538817469198
+        },
+        {
+          "month_index": 28,
+          "mean_market_change_cad": 291.8551634198455,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5882110959420223
+        },
+        {
+          "month_index": 29,
+          "mean_market_change_cad": 290.74308139005865,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6159532778476476
+        },
+        {
+          "month_index": 30,
+          "mean_market_change_cad": 318.11712174314795,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.5810353572316104
+        },
+        {
+          "month_index": 31,
+          "mean_market_change_cad": 296.17334330131257,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6080596874248051
+        },
+        {
+          "month_index": 32,
+          "mean_market_change_cad": 331.9022553321746,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6227161679903351
+        },
+        {
+          "month_index": 33,
+          "mean_market_change_cad": 288.03070238226803,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6422135186308701
+        },
+        {
+          "month_index": 34,
+          "mean_market_change_cad": 348.41535707904296,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6619013413438777
+        },
+        {
+          "month_index": 35,
+          "mean_market_change_cad": 302.75880763996906,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6757581263551492
+        },
+        {
+          "month_index": 36,
+          "mean_market_change_cad": 305.76552066023766,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6676818094469534
+        },
+        {
+          "month_index": 37,
+          "mean_market_change_cad": 353.10856822148094,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6815719535693395
+        },
+        {
+          "month_index": 38,
+          "mean_market_change_cad": 348.4229152713872,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.6869945242180537
+        },
+        {
+          "month_index": 39,
+          "mean_market_change_cad": 385.28590978977854,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.704014053328527
+        },
+        {
+          "month_index": 40,
+          "mean_market_change_cad": 371.3604205076597,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.748468921915178
+        },
+        {
+          "month_index": 41,
+          "mean_market_change_cad": 371.2456413630093,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7326618752410636
+        },
+        {
+          "month_index": 42,
+          "mean_market_change_cad": 390.17175452422225,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7154334075259087
+        },
+        {
+          "month_index": 43,
+          "mean_market_change_cad": 365.7986040425694,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7924534085529937
+        },
+        {
+          "month_index": 44,
+          "mean_market_change_cad": 410.37663522379694,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7328274954041633
+        },
+        {
+          "month_index": 45,
+          "mean_market_change_cad": 372.47613835746847,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7885500864711632
+        },
+        {
+          "month_index": 46,
+          "mean_market_change_cad": 334.7343308328759,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.7728685783416499
+        },
+        {
+          "month_index": 47,
+          "mean_market_change_cad": 423.73094686979266,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.8054694120086159
+        },
+        {
+          "month_index": 48,
+          "mean_market_change_cad": 396.7163235987343,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.791930385977066
+        },
+        {
+          "month_index": 49,
+          "mean_market_change_cad": 430.4226984084501,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.8260449038483835
+        },
+        {
+          "month_index": 50,
+          "mean_market_change_cad": 411.38272969588115,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.8438436517871803
+        },
+        {
+          "month_index": 51,
+          "mean_market_change_cad": 468.55255813159255,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.8093712851715145
+        },
+        {
+          "month_index": 52,
+          "mean_market_change_cad": 423.13153035789765,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.8588169321522144
+        },
+        {
+          "month_index": 53,
+          "mean_market_change_cad": 468.8384823042467,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.9156069658555789
+        },
+        {
+          "month_index": 54,
+          "mean_market_change_cad": 525.560304479862,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.8660604664368482
+        },
+        {
+          "month_index": 55,
+          "mean_market_change_cad": 412.9215715002994,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.9472410864977303
+        },
+        {
+          "month_index": 56,
+          "mean_market_change_cad": 488.75892833782916,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.9196038431163136
+        },
+        {
+          "month_index": 57,
+          "mean_market_change_cad": 508.2077907639569,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.898301184352963
+        },
+        {
+          "month_index": 58,
+          "mean_market_change_cad": 498.2453255371178,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.9627275156267778
+        },
+        {
+          "month_index": 59,
+          "mean_market_change_cad": 471.13016897046424,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.9988295631925698
+        },
+        {
+          "month_index": 60,
+          "mean_market_change_cad": 466.7452569444148,
+          "scheduled_contribution_cad": 500.0,
+          "requested_withdrawal_cad": 0.0,
+          "mean_funded_withdrawal_cad": 0.0,
+          "mean_unfunded_withdrawal_cad": 0.0,
+          "mean_trading_cost_cad": 0.9594814241806293
+        }
+      ]
+    }
+  },
+  "starts_after_scenario": false,
+  "scenario_assumptions_used": null,
+  "notes_cn": [
+    "这是管理账户未来金额的假设估算，不是保证收益、个人总财富或贷款净财富。",
+    "共同抽取历史三个月区块，保持当期ETF之间的共同变动；只用asof日前完整月份。",
+    "固定当前ETF构成及超出现金目标资金的部署比例，按月机械再平衡、扣费并执行现金和单ETF上限。",
+    "不会逐月重新训练Ridge或重做AI择时；与真实模型未来运行结果可能不同。",
+    "未来税后预算、确认投入、A和应急金目标保持不变；月末转入，欠款先由账户现金支付。",
+    "p10/median/p90为历史重抽样分布的分位数，不是保证区间，也不是统计置信区间。",
+    "账户外储蓄、贷款余额变化、税收、通胀和现金利息不包含在金额中。",
+    "若选择冲击，先完整运行冲击路径，再从该路径末端和更新后的预算开始未来估算；冲击不重复施加。"
+  ]
+}

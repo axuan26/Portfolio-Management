@@ -1,0 +1,9 @@
+{
+  "data": "model_source.xlsx",
+  "data_sha256": "d141ff99adb43e023d960d126cdef1d90e5d54705303f4e90455d583b2c3d187",
+  "new_script_sha256": "76219530f2b6de9a6df5aa4000f71a014fb406fe7b2856601d7ba8e44caf91e2",
+  "preserved_original_sha256": "6d85488351607fc10c4cbb914672ddbaf68a37480883f7cf4721c7b3cb981a73",
+  "config_sha256": "e17ed4b8d556d355d2446bdd55538a3df24454273b30e9ad8dba143c5868afaa",
+  "parameter_search_performed": false,
+  "evaluation_status": "development reuse of an already examined historical period"
+}

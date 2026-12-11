@@ -1,0 +1,8 @@
+{
+  "universe": "U2",
+  "strategies": [
+    "AI_Overlay",
+    "Anchored_Historical",
+    "Diversified_Base"
+  ]
+}

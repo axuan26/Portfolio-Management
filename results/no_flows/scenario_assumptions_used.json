@@ -1,0 +1,90 @@
+[
+  {
+    "name": "AI_expectations_rise",
+    "instant_returns": {
+      "XIC": 0.03,
+      "XFH": 0.04,
+      "XUS": 0.1,
+      "XEC": 0.04,
+      "CGR": 0.01,
+      "CIF": 0.015
+    },
+    "monthly_mean_shifts": {
+      "XIC": 0.002,
+      "XFH": 0.002,
+      "XUS": 0.004,
+      "XEC": 0.002
+    },
+    "volatility_multiplier": 1.15,
+    "correlation_stress": 0.1
+  },
+  {
+    "name": "AI_correction",
+    "instant_returns": {
+      "XIC": -0.1,
+      "XFH": -0.12,
+      "XBB": 0.02,
+      "XUS": -0.25,
+      "CGL.C": 0.05,
+      "XEC": -0.12,
+      "CGR": -0.12,
+      "CIF": -0.08
+    },
+    "monthly_mean_shifts": {
+      "XIC": -0.003,
+      "XFH": -0.003,
+      "XUS": -0.006,
+      "XEC": -0.003,
+      "CGR": -0.002,
+      "CIF": -0.0015
+    },
+    "volatility_multiplier": 1.8,
+    "correlation_stress": 0.25
+  },
+  {
+    "name": "Geopolitical_crisis",
+    "instant_returns": {
+      "XIC": -0.2,
+      "XFH": -0.22,
+      "XBB": -0.08,
+      "XUS": -0.25,
+      "CGL.C": 0.1,
+      "XEC": -0.22,
+      "CGR": -0.25,
+      "CIF": -0.18
+    },
+    "monthly_mean_shifts": {
+      "XIC": -0.004,
+      "XFH": -0.004,
+      "XBB": -0.001,
+      "XUS": -0.005,
+      "CGL.C": 0.002,
+      "XEC": -0.004,
+      "CGR": -0.004,
+      "CIF": -0.003
+    },
+    "volatility_multiplier": 2.0,
+    "correlation_stress": 0.3
+  },
+  {
+    "name": "Lottery_windfall",
+    "contribution_cad": 20000.0
+  },
+  {
+    "name": "One_month_income_surplus",
+    "contribution_cad": 500.0
+  },
+  {
+    "name": "Uninsured_accident",
+    "emergency_withdrawal_cad": 15000.0
+  },
+  {
+    "name": "One_month_unemployment",
+    "available_income_for_essentials_cad": 0.0
+  },
+  {
+    "name": "Income_recovers_after_emergency",
+    "emergency_withdrawal_cad": 2500.0,
+    "future_surplus_cad": 1000.0
+  }
+]

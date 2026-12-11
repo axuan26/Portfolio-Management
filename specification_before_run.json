@@ -1,0 +1,23 @@
+{
+  "package_version": "final_universe_2026_12_10",
+  "parameter_search_performed": false,
+  "scope": "Final universe update only; algorithm and hyperparameters retained. Illustrative anchor split XFH5/XEC5 predeclared, not tuned.",
+  "files_sha256": {
+    "build_outputs.py": "7eb7aed87b8ae2c1a019d78ec233b3fb5a8b51dab68d30ddc89dda2a7dbcb1ce",
+    "data/model_source.xlsx": "d141ff99adb43e023d960d126cdef1d90e5d54705303f4e90455d583b2c3d187",
+    "portfolio_budget_config.json": "2e71c381853ca95a6edb061cceb7f94f9d3c482b82f6d26af043dfed2e8d9e68",
+    "portfolio_data.py": "d67e6fe90ac2b6de3a9a3fb057e46fcf59625dffb33ba0897161916d6af7af7a",
+    "portfolio_improved_config.json": "19a8d3c73319eefe5958cfcd936fc566b93041425132567956f144a583132fac",
+    "portfolio_model_improved.py": "76219530f2b6de9a6df5aa4000f71a014fb406fe7b2856601d7ba8e44caf91e2",
+    "portfolio_model_original.py": "6d85488351607fc10c4cbb914672ddbaf68a37480883f7cf4721c7b3cb981a73",
+    "portfolio_optimizer.py": "57cf4dec107f2e7974e3182458d555cf6f27ebe6c558fc936d3ffec6a43d2eed",
+    "portfolio_projection.py": "ea4cfe0da167bf8d5fd0f8664ec2964d3ea68e19564cada3bd68d9d55f40191a",
+    "portfolio_web_interface.py": "d70179c463bc77821a5fb0b4d4c626001cdba63db997c4b7c1a78a6cb72ee97b",
+    "run_model.py": "4fad6c0564eef36bd5580172f0fad11a0347bc067e55a0cb98cf16fb65574946",
+    "serve_portfolio_api.py": "6c7927c8808038072c126c788c99d324ef1dedf8d12df663abdce71faeba4bfc",
+    "tests/verify_model.py": "4eaf5146d1a9f6bbff0c6a80a97b0a4568b7dff6a7d3b8f82461cb95d4e9479a",
+    "web_examples/frontend_api_example.js": "1da12c1c46bdadd4e75fecf032686db162de3fd5d5fa538ad0cb742ddb281b99",
+    "web_examples/portfolio_demo.html": "9f79b451f88146678ec3921fde29eaa9f0a9a3e28eecff5eb3f1fa34b7bd98e5",
+    "web_examples/portfolio_demo.js": "3a6a6173c22de1e31cc40524b0aa93b4a319e5356a463da999b66b8e6f0ca2c5"
+  }
+}

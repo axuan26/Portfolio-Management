@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>毕业生投资与应急金助手</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#17344b;background:#f3f6f8}*{box-sizing:border-box}body{margin:0}header{background:#17344b;color:white;padding:30px max(24px,calc((100vw - 1200px)/2))}header p{color:#c5d8e1;margin:8px 0 0}h1{font-size:27px;margin:0}main{max-width:1248px;margin:24px auto;padding:0 24px;display:grid;grid-template-columns:330px 1fr;gap:22px}section,.card{background:white;border:1px solid #dce5e9;border-radius:12px;padding:22px}h2{font-size:18px;margin:0 0 18px}label{display:block;font-size:13px;color:#405867;margin-top:13px}input,select{width:100%;font:inherit;border:1px solid #bccbd3;border-radius:6px;padding:9px;background:white;margin-top:5px;color:#17344b}small,.muted{font-size:12px;line-height:1.65;color:#5b707d}.right{display:grid;gap:18px;align-content:start}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{background:#eff6f6;border-radius:8px;padding:16px}.stat strong{display:block;font-size:23px;margin-top:8px;color:#117e86}.notice{padding:12px 16px;border-left:4px solid #147d86;background:#eaf4f5;font-size:13px;line-height:1.7}.warning{border-color:#a26b17;background:#fff5e5}#status{font-size:13px;min-height:23px}table{border-collapse:collapse;width:100%;font-size:13px}td,th{text-align:right;padding:10px 8px;border-bottom:1px solid #e3eaed}td:first-child,th:first-child{text-align:left}th{color:#526c79;font-weight:500}.legend{display:flex;gap:20px;font-size:12px;color:#5b707d}svg{width:100%;height:auto;display:block}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.spinner{opacity:.5}button{background:#147d86;color:white;padding:10px 14px;border:0;border-radius:6px;cursor:pointer;font:inherit;margin-top:14px}#error{color:#9b301d;font-size:13px;white-space:pre-wrap}details{margin-top:15px}summary{cursor:pointer;font-size:13px}#allocation{overflow-x:auto}footer{max-width:1200px;margin:20px auto 35px;padding:0 24px;font-size:12px;line-height:1.7;color:#5b707d}@media(max-width:800px){main{grid-template-columns:1fr}.stats{grid-template-columns:1fr}header{padding:24px}h1{font-size:23px}}
+</style></head><body>
+<header><h1>毕业生投资与应急金助手</h1><p>从实际预算出发，理解现金、ETF和生活变化。课堂研究演示。</p></header>
+<main><section><h2>你的当前设置</h2><form id="settings">
+<label>由本工具管理的金融资产（含现金，CAD）<input id="assets" type="number" min="0" max="100000000" value="20100" step="100"></label>
+<label>学生贷款余额（仅初始披露）<input id="loan" type="number" min="0" value="25000" step="100"></label>
+<label>税后月收入<input id="income" type="number" min="0" value="3500" step="100"></label>
+<div class="row"><label>必要月支出<input id="essentials" type="number" min="0" value="2500" step="100"></label><label>其他月支出<input id="other" type="number" min="0" value="500" step="100"></label></div>
+<small>必要支出已包含最低贷款月供，请勿重复计算。</small>
+<label>每月投入方式<select id="policy"><option value="confirmed_amount">我确认每月投入金额</option><option value="all_surplus">把全部正结余转入</option></select></label>
+<label id="amount-label">每月计划转入本账户（CAD）<input id="amount" type="number" min="0" value="500" step="100"></label>
+<small>收入下降时自动按正结余封顶；没有结余时暂停投入。剩余结余留在账户外。</small>
+<div class="row"><label>应急金覆盖月数<input id="coverage" type="number" min="0" max="24" value="4" step="1"></label><label>估算期限<select id="horizon"><option value="3">3年</option><option value="5" selected>5年</option><option value="10">10年</option></select></label></div>
+<label>风险偏好（研究映射，未验证问卷）<select id="risk"><option value="10">更重视稳定（A=10）</option><option value="5" selected>基础案例（A=5）</option><option value="3">接受更大波动（A=3）</option></select></label>
+<label>投资范围<select id="universe"><option value="U2">U2：全球股票、债券、黄金、房地产与基建</option><option value="U1">U1：加拿大股票、债券与黄金</option></select></label>
+<label>先经历一次假设情景<select id="shock"><option value="">无额外冲击</option><option value="AI_correction">AI市场调整</option><option value="Geopolitical_crisis">地缘政治危机</option><option value="Unemployment">失业</option><option value="Lottery_windfall">一次性收入</option><option value="Uninsured_accident">事故支出</option></select></label>
+<button type="submit">立即重新计算</button>
+</form><p class="muted">输入为演示示例，可自行修改。停止输入约0.7秒后自动更新；历史回测不会随每次输入自动运行。</p></section>
+<div class="right"><div id="status" role="status">正在连接模型…</div><div id="error" role="alert"></div>
+<div class="notice" id="data-note">正在读取数据版本…</div>
+<div id="output"><section><h2>当前预算与现金目标</h2><div class="stats"><div class="stat">每月实际转入<strong id="transfer">—</strong></div><div class="stat">每月账户外储蓄<strong id="outside">—</strong></div><div class="stat">应急金目标<strong id="reserve">—</strong></div></div><p id="budget-note" class="muted"></p></section>
+<section style="margin-top:18px"><h2>保持这些设置，未来账户可能有多少？</h2><p class="muted">历史区块重抽样估算：中位数及第10/90百分位。固定当前ETF构成和资金部署规则，按月扣费、补现金；不模拟未来AI重新训练，不保证收益。</p><div id="chart"></div><div class="legend"><span>▬ AI方案中位数</span><span>浅色区域：AI方案p10–p90</span><span style="color:#a26b17">▬ 相同约束、不用AI的政策中位数</span></div><p id="terminal" class="muted"></p><div class="notice warning" id="cash-warning" hidden></div></section>
+<section style="margin-top:18px"><h2>当前配置</h2><div id="allocation"></div><p id="allocation-note" class="muted"></p><details><summary>估算的范围与限制</summary><p class="muted">金额仅包含本账户，未计入账户外储蓄、未来贷款余额、通胀、税收或现金利息。未来预算保持不变；若发生冲击，估算从冲击路径末端开始。历史数据不等于实时市场价格。期限改变估算长度，目前不会自动改变优化权重。</p></details></section></div>
+</div></main><footer>本演示帮助小组验证输入、预算和未来金额的联动。完整的历史比较使用 /api/backtest。U1/U2使用同样的预算、现金和费用规则。CGR/CIF已由新表价格接入，M2仍需补全来源说明。</footer>
+<script src="/demo.js"></script></body></html>

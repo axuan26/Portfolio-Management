@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.3",
+  "currency": "CAD",
+  "weight_and_return_unit": "decimal",
+  "latest_market_data_date": "2025-12-31",
+  "earliest_forecast_signal_date": "2019-02-28",
+  "default_client": {
+    "financial_assets_cad": 20100.0,
+    "student_loan_balance_cad": 25000.0,
+    "essential_monthly_expenses_cad": 2500.0,
+    "cash_coverage_months": 4,
+    "minimum_cash_reserve_cad": 10000.0,
+    "monthly_contribution_cad": 0.0,
+    "monthly_withdrawal_cad": 0.0,
+    "risk_aversion_coefficient": 5.0,
+    "baseline_horizon_years": 5,
+    "gross_annual_income_cad": 70000.0,
+    "cashflow_mode": "manual",
+    "monthly_take_home_income_cad": null,
+    "other_monthly_expenses_cad": null,
+    "budget_contribution_policy": "all_surplus",
+    "confirmed_monthly_contribution_cad": null,
+    "reserve_from_expenses": true
+  },
+  "fixed_client_assumptions": {
+    "utility_function": "mean_variance_of_portfolio_simple_return",
+    "horizon_sensitivity_years": [
+      3,
+      5,
+      10
+    ],
+    "freeze_etf_buys_when_reserve_depleted": true
+  },
+  "editable_client_fields": [
+    "baseline_horizon_years",
+    "budget_contribution_policy",
+    "cash_coverage_months",
+    "cashflow_mode",
+    "confirmed_monthly_contribution_cad",
+    "essential_monthly_expenses_cad",
+    "financial_assets_cad",
+    "gross_annual_income_cad",
+    "minimum_cash_reserve_cad",
+    "monthly_contribution_cad",
+    "monthly_take_home_income_cad",
+    "monthly_withdrawal_cad",
+    "other_monthly_expenses_cad",
+    "reserve_from_expenses",
+    "risk_aversion_coefficient",
+    "student_loan_balance_cad"
+  ],
+  "universe_version": "final_2026_12_10",
+  "asset_metadata": {
+    "XIC": {
+      "label_cn": "加拿大股票",
+      "source_ticker": "XIC.TO"
+    },
+    "XUS": {
+      "label_cn": "美国股票",
+      "source_ticker": "XUS.TO",
+      "replaces": "XSP; different fund, not a symbol alias"
+    },
+    "XFH": {
+      "label_cn": "发达市场股票（CAD对冲）",
+      "source_ticker": "XFH.TO"
+    },
+    "XBB": {
+      "label_cn": "加拿大债券",
+      "source_ticker": "XBB.TO"
+    },
+    "CGL.C": {
+      "label_cn": "黄金（未对冲份额）",
+      "source_ticker": "CGL-C.TO",
+      "replaces": "CGL; different share class, not a symbol alias"
+    },
+    "CGR": {
+      "label_cn": "上市房地产",
+      "source_ticker": "CGR.TO"
+    },
+    "CIF": {
+      "label_cn": "上市基础设施",
+      "source_ticker": "CIF.TO"
+    },
+    "XEC": {
+      "label_cn": "新兴市场股票",
+      "source_ticker": "XEC.TO"
+    },
+    "CASH": {
+      "label_cn": "账户现金",
+      "source_ticker": null,
+      "nominal_return_assumption": 0.0
+    }
+  },
+  "base_sleeve_weights": {
+    "U1": {
+      "XIC": 0.5,
+      "XBB": 0.35,
+      "CGL.C": 0.15
+    },
+    "U2": {
+      "XIC": 0.15,
+      "XUS": 0.15,
+      "XFH": 0.05,
+      "XBB": 0.35,
+      "CGL.C": 0.15,
+      "CGR": 0.05,
+      "CIF": 0.05,
+      "XEC": 0.05
+    }
+  },
+  "universes": {
+    "U1": [
+      "XIC",
+      "XBB",
+      "CGL.C"
+    ],
+    "U2": [
+      "XIC",
+      "XUS",
+      "XFH",
+      "XBB",
+      "CGL.C",
+      "CGR",
+      "CIF",
+      "XEC"
+    ]
+  },
+  "strategies": [
+    "AI_Ridge",
+    "Markowitz",
+    "Diversified_Base",
+    "Anchored_Historical",
+    "AI_Overlay"
+  ],
+  "default_strategies": [
+    "AI_Overlay",
+    "Anchored_Historical",
+    "Markowitz"
+  ],
+  "scenario_presets": {
+    "AI_expectations_rise": {
+      "preset": "AI_expectations_rise",
+      "months": 1,
+      "apply_monthly_cashflow": false,
+      "instant_returns": {
+        "XIC": 0.03,
+        "XFH": 0.04,
+        "XUS": 0.1,
+        "XEC": 0.04,
+        "CGR": 0.01,
+        "CIF": 0.015
+      },
+      "monthly_mean_shifts": {
+        "XIC": 0.002,
+        "XFH": 0.002,
+        "XUS": 0.004,
+        "XEC": 0.002
+      },
+      "volatility_multiplier": 1.15,
+      "correlation_stress": 0.1
+    },
+    "AI_correction": {
+      "preset": "AI_correction",
+      "months": 1,
+      "apply_monthly_cashflow": false,
+      "instant_returns": {
+        "XIC": -0.1,
+        "XFH": -0.12,
+        "XBB": 0.02,
+        "XUS": -0.25,
+        "CGL.C": 0.05,
+        "XEC": -0.12,
+        "CGR": -0.12,
+        "CIF": -0.08
+      },
+      "monthly_mean_shifts": {
+        "XIC": -0.003,
+        "XFH": -0.003,
+        "XUS": -0.006,
+        "XEC": -0.003,
+        "CGR": -0.002,
+        "CIF": -0.0015
+      },
+      "volatility_multiplier": 1.8,
+      "correlation_stress": 0.25
+    },
+    "Geopolitical_crisis": {
+      "preset": "Geopolitical_crisis",
+      "months": 1,
+      "apply_monthly_cashflow": false,
+      "instant_returns": {
+        "XIC": -0.2,
+        "XFH": -0.22,
+        "XBB": -0.08,
+        "XUS": -0.25,
+        "CGL.C": 0.1,
+        "XEC": -0.22,
+        "CGR": -0.25,
+        "CIF": -0.18
+      },
+      "monthly_mean_shifts": {
+        "XIC": -0.004,
+        "XFH": -0.004,
+        "XBB": -0.001,
+        "XUS": -0.005,
+        "CGL.C": 0.002,
+        "XEC": -0.004,
+        "CGR": -0.004,
+        "CIF": -0.003
+      },
+      "volatility_multiplier": 2.0,
+      "correlation_stress": 0.3
+    },
+    "Lottery_windfall": {
+      "preset": "Lottery_windfall",
+      "months": 1,
+      "apply_monthly_cashflow": false,
+      "one_off_inflow_cad": 20000.0
+    },
+    "One_month_income_surplus": {
+      "preset": "One_month_income_surplus",
+      "months": 1,
+      "apply_monthly_cashflow": false,
+      "one_off_inflow_cad": 500.0
+    },
+    "Uninsured_accident": {
+      "preset": "Uninsured_accident",
+      "months": 1,
+      "apply_monthly_cashflow": false,
+      "one_off_expense_cad": 15000.0
+    },
+    "One_month_unemployment": {
+      "preset": "One_month_unemployment",
+      "months": 1,
+      "apply_monthly_cashflow": true,
+      "client_updates": {
+        "cashflow_mode": "budget",
+        "monthly_take_home_income_cad": 0.0,
+        "other_monthly_expenses_cad": 0.0,
+        "monthly_contribution_cad": 0.0,
+        "monthly_withdrawal_cad": 0.0
+      }
+    },
+    "Income_recovers_after_emergency": {
+      "preset": "Income_recovers_after_emergency",
+      "months": 1,
+      "apply_monthly_cashflow": false,
+      "one_off_expense_cad": 2500.0,
+      "recovery_inflow_cad": 1000.0
+    }
+  },
+  "projection_endpoint": "POST /api/project",
+  "contribution_policies": [
+    "all_surplus",
+    "confirmed_amount"
+  ],
+  "dataset_status": {
+    "active_file": "data/model_source.xlsx",
+    "updated_universe_status": "final_declared_universes_active_prices_and_daily_returns_reconciled",
+    "daily_returns_derived_from_adjusted_prices": true,
+    "active_new_assets": [
+      "XUS",
+      "CGL.C",
+      "XEC"
+    ],
+    "inactive_assets": [
+      "XSP",
+      "CGL",
+      "CMR",
+      "NGPE"
+    ],
+    "active_etf_counts": {
+      "U1": 3,
+      "U2": 8
+    },
+    "cash_return_assumption": 0.0,
+    "NGPE_included": false,
+    "scheduled_cashflow_timing": "month_end_after_market_return",
+    "remaining_documentation": "M2 to complete CGR/CIF source and distribution-adjustment provenance."
+  },
+  "notes_cn": [
+    "数据截至2025-12-31，页面应显示历史数据日期。",
+    "权重与收益用小数传输；页面显示百分比时乘100。金额单位为加元。",
+    "税前年薪只作背景；预算模式另需税后月收入及其他月支出。",
+    "期限作为客户信息与评估期限，本模型尚不根据期限单独改变配置。",
+    "情景中的市场价格变化是人为假设，不是AI自动预测的新闻影响。",
+    "确认投入金额以加元填写，实际投入不超过当月正结余；收入下降时自动减少或暂停。",
+    "已按最终表启用U1三只ETF、U2八只ETF；XUS、CGL.C、XEC使用各自价格，CMR不属于本次投资范围。",
+    "project给固定当前配置政策的历史重抽样估算，不是未来AI调仓回测或保证收益。",
+    "calculate是配置和假设现金流路径；历史绩效改变时必须调用backtest。"
+  ]
+}

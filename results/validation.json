@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Eight active daily return series reconcile against adjusted prices and supplied daily data; 130 complete months; 120 legacy months reconcile on shared assets; all 20 supplied correlations reconcile.",
+    "All 20 paths: identical dates, reconciled daily TWR, exact trading fees, nonnegative allocations, cash floor, post-trade ETF cap, subsequent-day execution and bounded executed tilts.",
+    "Zero-flow NAV equals compounded net returns; all 82 monthly CAD500 transfers occur at month-end; total added principal CAD41000.",
+    "An as-of backtest ending 2019-04-15 receives March salary transfer only; incomplete April is not credited.",
+    "Rescaled solver agrees with an independently computed interior optimum; objective and constraints unchanged.",
+    "Changing every future observation leaves past forecasts, covariance and allocations unchanged; all training targets mature before each signal.",
+    "Confirmed transfers are capped by positive surplus, outside savings are separate, unemployment pauses contributions and creates essential-spending withdrawals.",
+    "Emergency accounting: cash first, net sale fees, no new ETF buys during recovery, explicit unfunded expenses; four zero-income months fund CAD10000 of essentials.",
+    "60-month, 1000-path illustrations reproduce exactly; external principal separated; percentile order and internal self-financing checks pass.",
+    "HTTP metadata, demo HTML and calculate endpoint agree with Python service; new universe labels and schema 1.3 are active."
+  ],
+  "source_sha256": "d141ff99adb43e023d960d126cdef1d90e5d54705303f4e90455d583b2c3d187",
+  "paths_verified": 20,
+  "checks_count": 10,
+  "browser_visual_acceptance": "Not performed; M4 to verify final frontend in own browser."
+}

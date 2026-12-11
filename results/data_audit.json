@@ -1,0 +1,71 @@
+{
+  "status": "ACTIVE_FINAL_UNIVERSES_NUMERIC_CHECKS_PASSED",
+  "source_file": "model_source.xlsx",
+  "source_sha256": "d141ff99adb43e023d960d126cdef1d90e5d54705303f4e90455d583b2c3d187",
+  "price_field": "adjusted_close_cad; CAD distribution/split-adjusted per supplied source notes",
+  "universes": {
+    "U1": [
+      "XIC",
+      "XBB",
+      "CGL.C",
+      "CASH"
+    ],
+    "U2": [
+      "XIC",
+      "XUS",
+      "XFH",
+      "XBB",
+      "CGL.C",
+      "CGR",
+      "CIF",
+      "XEC",
+      "CASH"
+    ]
+  },
+  "daily_observations": 2725,
+  "daily_start": "2015-02-23",
+  "daily_end": "2025-12-31",
+  "complete_months": 130,
+  "monthly_start": "2015-03-31",
+  "monthly_end": "2025-12-31",
+  "active_asset_count": 8,
+  "supplied_daily_assets_reconciled": [
+    "XIC",
+    "XUS",
+    "XFH",
+    "XBB",
+    "CGL.C",
+    "CGR",
+    "CIF",
+    "XEC"
+  ],
+  "max_absolute_daily_reconciliation_error": 0.0,
+  "supplied_months_reconciled": 120,
+  "legacy_monthly_assets_checked": [
+    "XIC",
+    "XFH",
+    "XBB",
+    "CGR",
+    "CIF",
+    "CASH"
+  ],
+  "max_absolute_monthly_reconciliation_error": 4.475586568020162e-16,
+  "full_sample_correlation_cells_checked": 20,
+  "max_correlation_error": 1.6653345369377348e-15,
+  "full_sample_correlations_used_for_historical_decisions": false,
+  "inactive_assets": [
+    "XSP",
+    "CGL",
+    "CMR",
+    "NGPE"
+  ],
+  "cash_policy": "CASH remains a zero-return balance. CMR is a correlation candidate, absent from both declared universes.",
+  "base_policy": "U1 unchanged percentages with new gold class. U2 replaces XSP with XUS and CGL with CGL.C; split previous XFH 10% into XFH5% and XEC5%. All remaining anchor percentages unchanged.",
+  "remaining_documentation": [
+    "Readme, etf_list, returns_daily_cad, returns_monthly_cad and monthly_summary contain legacy fields. They do not define active universes.",
+    "XUS/CGL.C/XEC are new source series, never aliases for the old hedged series.",
+    "New source notes specify Yahoo adjusted prices and CGL.C unhedged share class. Raw vendor extracts for some additions remain absent.",
+    "CGR/CIF retained from the existing supplied workbook; carry forward the external provenance limitation."
+  ],
+  "source_modified": false
+}

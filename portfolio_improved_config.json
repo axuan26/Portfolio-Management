@@ -1,0 +1,90 @@
+{
+  "client": {
+    "financial_assets_cad": 20100.0,
+    "student_loan_balance_cad": 25000.0,
+    "essential_monthly_expenses_cad": 2500.0,
+    "cash_coverage_months": 4,
+    "minimum_cash_reserve_cad": 10000.0,
+    "monthly_contribution_cad": 0.0,
+    "monthly_withdrawal_cad": 0.0,
+    "risk_aversion_coefficient": 5.0,
+    "utility_function": "mean_variance_of_portfolio_simple_return",
+    "baseline_horizon_years": 5,
+    "horizon_sensitivity_years": [
+      3,
+      5,
+      10
+    ],
+    "gross_annual_income_cad": 70000.0,
+    "cashflow_mode": "manual",
+    "monthly_take_home_income_cad": null,
+    "other_monthly_expenses_cad": null,
+    "budget_contribution_policy": "all_surplus",
+    "confirmed_monthly_contribution_cad": null,
+    "reserve_from_expenses": true,
+    "freeze_etf_buys_when_reserve_depleted": true
+  },
+  "implementation_assumptions": {
+    "forecast_model": "StandardScaler + Ridge, separate model per ETF",
+    "ridge_alpha": 10.0,
+    "feature_lookback_months": 12,
+    "minimum_training_months": 36,
+    "maximum_training_months": 60,
+    "historical_mean_months": 36,
+    "covariance_daily_observations": 756,
+    "minimum_covariance_daily_observations": 252,
+    "trading_days_per_month": 21,
+    "maximum_single_etf_weight": 0.3,
+    "transaction_cost_bps_per_etf_dollar_traded": 10.0,
+    "allow_short_selling": false,
+    "allow_leverage": false,
+    "cash_nominal_return": 0.0,
+    "execution": "signal at prior close; execute at next trading-day close",
+    "risk_trigger_annual_volatility": 0.15,
+    "risk_trigger_drawdown": 0.1,
+    "risk_trigger_cooldown_trading_days": 5,
+    "backtest_requested_start": "2019-01-01",
+    "projection_paths": 1000,
+    "projection_block_months": 3,
+    "random_seed": 9536
+  },
+  "provenance": {
+    "client": "Revised client portrait supplied by member 1; illustrative client, not measured personal facts",
+    "market_data": "Final supplied workbook: eight daily CAD ETF returns from adjusted_close_cad; reconcile all eight against correlation_daily_returns; derive monthly returns consistently.",
+    "implementation": "Caps, costs, model settings and risk thresholds are provisional research choices, not member-1 facts",
+    "horizon": "Horizon changes bootstrap length, not A or allocation. No future Ridge refits in illustrations.",
+    "debt": "Loan used for initial net-wealth disclosure. Ordinary debt payments included once in essentials and paid outside baseline portfolio.",
+    "cash": "Fixed CAD target, not a permanent 49.75% floor. Emergency depletion is permitted and tracked.",
+    "client_extension": "Proposed member-1 supplement; unchanged baseline, optional budget inputs. No inferred Canadian tax rate.",
+    "new_model": "One fixed diversified-anchor variant plus a no-AI matched control and a fixed-base reference.",
+    "cost": "Actual charged fee remains 10 bps; objective multiplier 2 is a turnover deterrent, not an extra charged fee.",
+    "base_weights": "Transparent policy, not fitted: retain 50% equity/sector ETFs, 35% bonds, 15% gold. U2 replaces XSP15% with XUS15%, CGL15% with CGL.C15%; split old XFH10% into XFH5% and XEC5%. U1 replaces gold class only.",
+    "cashflow_timing": "Scheduled net contributions/withdrawals at month-end after market return; dated client changes and one-off emergencies at first trading day."
+  },
+  "overlay_assumptions": {
+    "base_sleeve_weights": {
+      "U1": {
+        "XIC": 0.5,
+        "XBB": 0.35,
+        "CGL.C": 0.15
+      },
+      "U2": {
+        "XIC": 0.15,
+        "XUS": 0.15,
+        "XFH": 0.05,
+        "XBB": 0.35,
+        "CGL.C": 0.15,
+        "CGR": 0.05,
+        "CIF": 0.05,
+        "XEC": 0.05
+      }
+    },
+    "ai_forecast_weight": 0.25,
+    "maximum_sleeve_tilt": 0.05,
+    "tracking_penalty_monthly": 0.1,
+    "cost_multiplier_in_objective": 2.0,
+    "no_trade_band_total_weight": 0.02,
+    "interpretation": "Fixed research choices, selected before this comparison run; no parameter search.",
+    "evaluation_status": "2019-2025 already inspected; this revision is a development comparison, NOT a fresh independent test."
+  }
+}

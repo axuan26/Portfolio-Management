@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.3",
+  "universe": "U2",
+  "asof_date": "2025-12-31",
+  "currency": "CAD",
+  "client_inputs_used": {
+    "financial_assets_cad": 20100.0,
+    "student_loan_balance_cad": 25000.0,
+    "essential_monthly_expenses_cad": 2500.0,
+    "cash_coverage_months": 4,
+    "minimum_cash_reserve_cad": 10000.0,
+    "monthly_contribution_cad": 0.0,
+    "monthly_withdrawal_cad": 0.0,
+    "risk_aversion_coefficient": 5.0,
+    "utility_function": "mean_variance_of_portfolio_simple_return",
+    "baseline_horizon_years": 5,
+    "horizon_sensitivity_years": [
+      3,
+      5,
+      10
+    ],
+    "gross_annual_income_cad": 70000.0,
+    "cashflow_mode": "budget",
+    "monthly_take_home_income_cad": 3500,
+    "other_monthly_expenses_cad": 500,
+    "budget_contribution_policy": "confirmed_amount",
+    "confirmed_monthly_contribution_cad": 500,
+    "reserve_from_expenses": true,
+    "freeze_etf_buys_when_reserve_depleted": true
+  },
+  "initial_net_wealth_cad": -4900.0,
+  "budget": {
+    "mode": "budget",
+    "budget_surplus_cad": 500.0,
+    "contribution_policy": "confirmed_amount",
+    "confirmed_instruction_cad": 500,
+    "actual_monthly_contribution_cad": 500.0,
+    "monthly_withdrawal_cad": 0.0,
+    "monthly_savings_outside_managed_account_cad": 0.0,
+    "instruction_reduced_to_available_surplus": false,
+    "scope": "managed_account_only; outside savings are not available for simulated withdrawals"
+  },
+  "scenario_assumptions_used": null,
+  "results": {
+    "AI_Overlay": {
+      "baseline": {
+        "portfolio_value_cad": 20089.91008991009,
+        "weights": {
+          "XIC": 0.09595948571476101,
+          "XUS": 0.10044753853803508,
+          "XFH": 0.0011293756260598454,
+          "XBB": 0.15067130780705773,
+          "CGL.C": 0.10044753853803204,
+          "CGR": 0.0,
+          "CIF": 0.05022376926901451,
+          "XEC": 0.003358677197213537,
+          "CASH": 0.4977623073098263
+        },
+        "amounts_cad": {
+          "XIC": 1927.8174402835602,
+          "XUS": 2017.9820179819035,
+          "XFH": 22.689054785278213,
+          "XBB": 3026.973026972958,
+          "CGL.C": 2017.9820179818423,
+          "CGR": 0.0,
+          "CIF": 1008.9910089908908,
+          "XEC": 67.47552291305118,
+          "CASH": 10000.000000000606
+        },
+        "cash_target_cad": 10000.0,
+        "reserve_gap_cad": 0.0,
+        "estimated_annualized_volatility": 0.03736926836112441,
+        "forecast_monthly_return_not_realized": 0.007423123312072084,
+        "client_monthly_contribution_cad": 500.0,
+        "client_monthly_withdrawal_cad": 0.0,
+        "initial_trading_cost_cad": 10.089910089909484,
+        "action": "executed",
+        "budget": {
+          "mode": "budget",
+          "budget_surplus_cad": 500.0,
+          "contribution_policy": "confirmed_amount",
+          "confirmed_instruction_cad": 500,
+          "actual_monthly_contribution_cad": 500.0,
+          "monthly_withdrawal_cad": 0.0,
+          "monthly_savings_outside_managed_account_cad": 0.0,
+          "instruction_reduced_to_available_surplus": false,
+          "scope": "managed_account_only; outside savings are not available for simulated withdrawals"
+        },
+        "explanation_cn": "应急金目标为10,000加元，当前现金为10,000加元。 按该策略的约束重新配置，并扣除实际模拟交易费。"
+      },
+      "scenario_path": [],
+      "after_scenario": null
+    },
+    "Anchored_Historical": {
+      "baseline": {
+        "portfolio_value_cad": 20089.91008991009,
+        "weights": {
+          "XIC": 0.08846070690008888,
+          "XUS": 0.10044753853802817,
+          "XFH": 0.008507091709201468,
+          "XBB": 0.1506713078070502,
+          "CGL.C": 0.10044753853802506,
+          "CGR": 3.5409128514488546e-16,
+          "CIF": 0.04821170086724012,
+          "XEC": 0.00549180833050537,
+          "CASH": 0.49776230730986043
+        },
+        "amounts_cad": {
+          "XIC": 1777.1676481126747,
+          "XUS": 2017.9820179817646,
+          "XFH": 170.90670756447702,
+          "XBB": 3026.9730269728066,
+          "CGL.C": 2017.982017981702,
+          "CGR": 7.113662082181464e-12,
+          "CIF": 968.5687357044943,
+          "XEC": 110.32993559087211,
+          "CASH": 10000.000000001291
+        },
+        "cash_target_cad": 10000.0,
+        "reserve_gap_cad": 0.0,
+        "estimated_annualized_volatility": 0.0372130109614571,
+        "forecast_monthly_return_not_realized": 0.007389666049580318,
+        "client_monthly_contribution_cad": 500.0,
+        "client_monthly_withdrawal_cad": 0.0,
+        "initial_trading_cost_cad": 10.089910089908798,
+        "action": "executed",
+        "budget": {
+          "mode": "budget",
+          "budget_surplus_cad": 500.0,
+          "contribution_policy": "confirmed_amount",
+          "confirmed_instruction_cad": 500,
+          "actual_monthly_contribution_cad": 500.0,
+          "monthly_withdrawal_cad": 0.0,
+          "monthly_savings_outside_managed_account_cad": 0.0,
+          "instruction_reduced_to_available_surplus": false,
+          "scope": "managed_account_only; outside savings are not available for simulated withdrawals"
+        },
+        "explanation_cn": "应急金目标为10,000加元，当前现金为10,000加元。 按该策略的约束重新配置，并扣除实际模拟交易费。"
+      },
+      "scenario_path": [],
+      "after_scenario": null
+    },
+    "Markowitz": {
+      "baseline": {
+        "portfolio_value_cad": 20089.91008991009,
+        "weights": {
+          "XIC": 0.0,
+          "XUS": 0.19491458744263238,
+          "XFH": 0.0,
+          "XBB": 2.2380685909900267e-16,
+          "CGL.C": 0.2999999999999982,
+          "CGR": 0.0,
+          "CIF": 0.007323105247566302,
+          "XEC": 0.0,
+          "CASH": 0.4977623073098029
+        },
+        "amounts_cad": {
+          "XIC": 0.0,
+          "XUS": 3915.8165369344024,
+          "XFH": 0.0,
+          "XBB": 4.496259676804139e-12,
+          "CGL.C": 6026.973026972991,
+          "CGR": 0.0,
+          "CIF": 147.12052600255578,
+          "XEC": 0.0,
+          "CASH": 10000.000000000136
+        },
+        "cash_target_cad": 10000.0,
+        "reserve_gap_cad": 0.0,
+        "estimated_annualized_volatility": 0.05311891268352756,
+        "forecast_monthly_return_not_realized": 0.011104804292617646,
+        "client_monthly_contribution_cad": 500.0,
+        "client_monthly_withdrawal_cad": 0.0,
+        "initial_trading_cost_cad": 10.089910089909955,
+        "action": "executed",
+        "budget": {
+          "mode": "budget",
+          "budget_surplus_cad": 500.0,
+          "contribution_policy": "confirmed_amount",
+          "confirmed_instruction_cad": 500,
+          "actual_monthly_contribution_cad": 500.0,
+          "monthly_withdrawal_cad": 0.0,
+          "monthly_savings_outside_managed_account_cad": 0.0,
+          "instruction_reduced_to_available_surplus": false,
+          "scope": "managed_account_only; outside savings are not available for simulated withdrawals"
+        },
+        "explanation_cn": "应急金目标为10,000加元，当前现金为10,000加元。 按该策略的约束重新配置，并扣除实际模拟交易费。"
+      },
+      "scenario_path": [],
+      "after_scenario": null
+    }
+  },
+  "explanation_type": "deterministic_rules_not_external_LLM",
+  "saved_historical_reference_inputs_match": false,
+  "notes_cn": [
+    "历史数据日期与假设情景必须分别标注。",
+    "确认投入指每月计划金额；实际按当前正结余封顶。未转入的结余属于账户外储蓄。",
+    "冲击先作用于原持仓，随后才处理现金流和调仓。",
+    "多月路径仅重复给定现金流，市场价格冲击只在第1个月发生；后续市场收益设为0，风险及预测假设固定，不是未来收益预测。",
+    "税前年薪不自动换算税后收入。改变税后收入会改变预算；需开启情景的月度现金流才能让未来结余进入账户。",
+    "客户参数变更后的历史绩效应调用run_backtest或/api/backtest，不复用旧客户曲线。",
+    "3至10年期限暂不单独改变目标权重；贷款未来余额没有单独建模。"
+  ]
+}

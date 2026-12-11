@@ -1,0 +1,30 @@
+{
+  "universe": "U2",
+  "strategies": [
+    "AI_Overlay",
+    "Anchored_Historical",
+    "Markowitz"
+  ],
+  "client": {
+    "financial_assets_cad": 20100.0,
+    "student_loan_balance_cad": 25000.0,
+    "essential_monthly_expenses_cad": 2500.0,
+    "cash_coverage_months": 4,
+    "minimum_cash_reserve_cad": 10000.0,
+    "monthly_contribution_cad": 0.0,
+    "monthly_withdrawal_cad": 0.0,
+    "risk_aversion_coefficient": 5.0,
+    "baseline_horizon_years": 5,
+    "gross_annual_income_cad": 70000.0,
+    "cashflow_mode": "budget",
+    "monthly_take_home_income_cad": 3500,
+    "other_monthly_expenses_cad": 500,
+    "budget_contribution_policy": "confirmed_amount",
+    "confirmed_monthly_contribution_cad": 500,
+    "reserve_from_expenses": true
+  },
+  "projection": {
+    "months": 60,
+    "paths": 1000
+  }
+}
